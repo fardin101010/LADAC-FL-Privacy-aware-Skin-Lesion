@@ -1,0 +1,41 @@
+project_name: skin_fl_q1_v2
+
+paths:
+  metadata_csv: data/HAM10000_metadata.csv
+  clean_metadata_csv: data/metadata/HAM10000_metadata_clean.csv
+  train_csv: data/splits/train_metadata.csv
+  test_csv: data/splits/test_metadata.csv
+  images_part1: data/HAM10000_images_part_1
+  images_part2: data/HAM10000_images_part_2
+  clients_root: data/clients_5
+  checkpoints: outputs/checkpoints
+  results: outputs/results
+  figures: outputs/figures
+  logs: outputs/logs
+
+data:
+  image_size: 224
+  num_classes: 7
+  test_size: 0.25
+
+training:
+  model_name: resnet18
+  batch_size: 16
+  learning_rate: 0.0001
+  num_epochs: 20
+  patience: 5
+  use_class_weights: true
+  num_workers: 0
+
+federated:
+  num_clients: 5
+  rounds: 10
+  local_epochs: 1
+  batch_size: 16
+  learning_rate: 0.0001
+  alpha: 0.5
+
+privacy:
+  enabled: true
+  dp_clip_norm: 50.0
+  dp_noise_multiplier: 0.0001
