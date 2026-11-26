@@ -1,0 +1,56 @@
+[
+  {
+    "from_round": 1,
+    "to_round": 2,
+    "l2_distance": 8.283357175463824,
+    "updated": true
+  },
+  {
+    "from_round": 2,
+    "to_round": 3,
+    "l2_distance": 8.424144475959384,
+    "updated": true
+  },
+  {
+    "from_round": 3,
+    "to_round": 4,
+    "l2_distance": 8.639083098890277,
+    "updated": true
+  },
+  {
+    "from_round": 4,
+    "to_round": 5,
+    "l2_distance": 8.663573215522314,
+    "updated": true
+  },
+  {
+    "from_round": 5,
+    "to_round": 6,
+    "l2_distance": 8.563214622347445,
+    "updated": true
+  },
+  {
+    "from_round": 6,
+    "to_round": 7,
+    "l2_distance": 8.344926364161767,
+    "updated": true
+  },
+  {
+    "from_round": 7,
+    "to_round": 8,
+    "l2_distance": 8.504024743952208,
+    "updated": true
+  },
+  {
+    "from_round": 8,
+    "to_round": 9,
+    "l2_distance": 8.221249620843635,
+    "updated": true
+  },
+  {
+    "from_round": 9,
+    "to_round": 10,
+    "l2_distance": 8.306856982157875,
+    "updated": true
+  }
+]

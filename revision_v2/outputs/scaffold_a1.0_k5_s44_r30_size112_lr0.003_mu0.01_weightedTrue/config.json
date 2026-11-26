@@ -1,0 +1,33 @@
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 1.0,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "seed": 44,
+  "method": "scaffold",
+  "client_sizes": [
+    1463,
+    489,
+    2169,
+    1865,
+    426
+  ]
+}

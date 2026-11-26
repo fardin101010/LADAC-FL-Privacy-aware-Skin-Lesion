@@ -1,0 +1,452 @@
+[
+  {
+    "round": 1,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.32587064676616917,
+    "macro_f1": 0.151610600115568,
+    "balanced_accuracy": 0.23327413369684752
+  },
+  {
+    "round": 2,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.09079601990049752,
+    "macro_f1": 0.07159524534559523,
+    "balanced_accuracy": 0.29639050313057197
+  },
+  {
+    "round": 3,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.1044776119402985,
+    "macro_f1": 0.07952171423193395,
+    "balanced_accuracy": 0.32374058267847866
+  },
+  {
+    "round": 4,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.15422885572139303,
+    "macro_f1": 0.12663247606402914,
+    "balanced_accuracy": 0.3122856612658098
+  },
+  {
+    "round": 5,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.18159203980099503,
+    "macro_f1": 0.15268817208264582,
+    "balanced_accuracy": 0.33828891647740783
+  },
+  {
+    "round": 6,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.20087064676616914,
+    "macro_f1": 0.17619233624892958,
+    "balanced_accuracy": 0.35055652905727946
+  },
+  {
+    "round": 7,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.20833333333333334,
+    "macro_f1": 0.18346793328039798,
+    "balanced_accuracy": 0.3659364521779868
+  },
+  {
+    "round": 8,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.208955223880597,
+    "macro_f1": 0.1858114542098502,
+    "balanced_accuracy": 0.37161850769731347
+  },
+  {
+    "round": 9,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.21766169154228857,
+    "macro_f1": 0.18944646732310208,
+    "balanced_accuracy": 0.37449266090938854
+  },
+  {
+    "round": 10,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.22201492537313433,
+    "macro_f1": 0.19522986872522427,
+    "balanced_accuracy": 0.37309810975507024
+  },
+  {
+    "round": 11,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.26554726368159204,
+    "macro_f1": 0.2069638400840552,
+    "balanced_accuracy": 0.3796646422675937
+  },
+  {
+    "round": 12,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.27114427860696516,
+    "macro_f1": 0.20911631083869106,
+    "balanced_accuracy": 0.37112861204616415
+  },
+  {
+    "round": 13,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.2543532338308458,
+    "macro_f1": 0.20676819700769644,
+    "balanced_accuracy": 0.3659471123858275
+  },
+  {
+    "round": 14,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.26492537313432835,
+    "macro_f1": 0.21061689416167956,
+    "balanced_accuracy": 0.365535107378466
+  },
+  {
+    "round": 15,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.2804726368159204,
+    "macro_f1": 0.22305264982588804,
+    "balanced_accuracy": 0.38299640264066276
+  },
+  {
+    "round": 16,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.27176616915422885,
+    "macro_f1": 0.22625402122221613,
+    "balanced_accuracy": 0.3860045346343724
+  },
+  {
+    "round": 17,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.2885572139303483,
+    "macro_f1": 0.22700293224331508,
+    "balanced_accuracy": 0.38290910102391745
+  },
+  {
+    "round": 18,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.2960199004975124,
+    "macro_f1": 0.22891417938846642,
+    "balanced_accuracy": 0.38248277133914765
+  },
+  {
+    "round": 19,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.2922885572139303,
+    "macro_f1": 0.22862714051369282,
+    "balanced_accuracy": 0.38284819604778864
+  },
+  {
+    "round": 20,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.3009950248756219,
+    "macro_f1": 0.23637230135365042,
+    "balanced_accuracy": 0.3824464516740193
+  },
+  {
+    "round": 21,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.31529850746268656,
+    "macro_f1": 0.2518252051186279,
+    "balanced_accuracy": 0.39842197216086195
+  },
+  {
+    "round": 22,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.26741293532338306,
+    "macro_f1": 0.23069157548534733,
+    "balanced_accuracy": 0.40514343497375344
+  },
+  {
+    "round": 23,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.32027363184079605,
+    "macro_f1": 0.25105902644674405,
+    "balanced_accuracy": 0.39602052921503705
+  },
+  {
+    "round": 24,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.3420398009950249,
+    "macro_f1": 0.24644396131839433,
+    "balanced_accuracy": 0.40020601854981613
+  },
+  {
+    "round": 25,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.31654228855721395,
+    "macro_f1": 0.25286121627130953,
+    "balanced_accuracy": 0.3953573955858351
+  },
+  {
+    "round": 26,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.3370646766169154,
+    "macro_f1": 0.2577580318867221,
+    "balanced_accuracy": 0.3910881615350141
+  },
+  {
+    "round": 27,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.3240049751243781,
+    "macro_f1": 0.2549298089895608,
+    "balanced_accuracy": 0.4022641301072299
+  },
+  {
+    "round": 28,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.3351990049751244,
+    "macro_f1": 0.2621939894291784,
+    "balanced_accuracy": 0.3931664953094156
+  },
+  {
+    "round": 29,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.3289800995024876,
+    "macro_f1": 0.26073739383515804,
+    "balanced_accuracy": 0.3955756466628328
+  },
+  {
+    "round": 30,
+    "beta_used": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "beta_next": {
+      "classifier": 1.0,
+      "residual": 1.0
+    },
+    "disagreement": {},
+    "accuracy": 0.3718905472636816,
+    "macro_f1": 0.2732855429810886,
+    "balanced_accuracy": 0.40106532743747325
+  }
+]

@@ -1,0 +1,198 @@
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\balance\adaptive_balanced_s42\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "seed": 42,
+  "method": "adaptive",
+  "partition": "balanced_lesion_groups",
+  "client_sizes": [
+    1283,
+    1283,
+    1282,
+    1282,
+    1282
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\balance\adaptive_balanced_s42\test.json
+{
+  "accuracy": 0.6761904761904762,
+  "macro_f1": 0.484807470599692,
+  "balanced_accuracy": 0.5373131147277385
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\balance\adaptive_balanced_s43\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "seed": 43,
+  "method": "adaptive",
+  "partition": "balanced_lesion_groups",
+  "client_sizes": [
+    1283,
+    1283,
+    1282,
+    1282,
+    1282
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\balance\adaptive_balanced_s43\test.json
+{
+  "accuracy": 0.693734335839599,
+  "macro_f1": 0.480814220500599,
+  "balanced_accuracy": 0.5218938131475271
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\balance\adaptive_balanced_s44\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "seed": 44,
+  "method": "adaptive",
+  "partition": "balanced_lesion_groups",
+  "client_sizes": [
+    1283,
+    1283,
+    1282,
+    1282,
+    1282
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\balance\adaptive_balanced_s44\test.json
+{
+  "accuracy": 0.72531328320802,
+  "macro_f1": 0.4886222463821253,
+  "balanced_accuracy": 0.4990545409395713
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\balance\scaffold_balanced_s42\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "seed": 42,
+  "method": "scaffold",
+  "partition": "balanced_lesion_groups",
+  "client_sizes": [
+    1283,
+    1283,
+    1282,
+    1282,
+    1282
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\balance\scaffold_balanced_s42\test.json
+{
+  "accuracy": 0.6761904761904762,
+  "macro_f1": 0.4849952208530876,
+  "balanced_accuracy": 0.5373131147277385
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\balance\scaffold_balanced_s43\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "seed": 43,
+  "method": "scaffold",
+  "partition": "balanced_lesion_groups",
+  "client_sizes": [
+    1283,
+    1283,
+    1282,
+    1282,
+    1282
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\balance\scaffold_balanced_s43\test.json
+{
+  "accuracy": 0.6947368421052632,
+  "macro_f1": 0.47866996721126387,
+  "balanced_accuracy": 0.52078578878595
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\balance\scaffold_balanced_s44\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "seed": 44,
+  "method": "scaffold",
+  "partition": "balanced_lesion_groups",
+  "client_sizes": [
+    1283,
+    1283,
+    1282,
+    1282,
+    1282
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\balance\scaffold_balanced_s44\test.json
+{
+  "accuracy": 0.72531328320802,
+  "macro_f1": 0.4886222463821253,
+  "balanced_accuracy": 0.4990545409395713
+}

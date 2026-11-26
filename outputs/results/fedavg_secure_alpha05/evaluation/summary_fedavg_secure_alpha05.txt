@@ -1,0 +1,12 @@
+FedAvg Secure Alpha 0.5 Final Summary
+================================
+Selected checkpoint type: best
+Checkpoint used: E:\Thesis\skin_fl_q1_v2\outputs\checkpoints\fedavg_secure_alpha05\best_fedavg_secure_alpha05.pth
+Accuracy: 0.773615
+Balanced Accuracy: 0.585995
+Macro F1: 0.622445
+Weighted F1: 0.781293
+Macro Precision: 0.740481
+Macro Recall: 0.585995
+Unique predicted classes: 7
+Collapsed prediction: False

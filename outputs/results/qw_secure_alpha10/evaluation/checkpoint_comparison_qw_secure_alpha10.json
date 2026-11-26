@@ -1,0 +1,86 @@
+{
+  "best": {
+    "checkpoint_path": "E:\\Thesis\\skin_fl_q1_v2\\outputs\\checkpoints\\qw_secure_alpha10\\best_qw_secure_alpha10.pth",
+    "metrics": {
+      "accuracy": 0.8019131127939418,
+      "balanced_accuracy": 0.6753271959480039,
+      "macro_f1": 0.6606044774107358,
+      "weighted_f1": 0.8005367154797559,
+      "macro_precision": 0.6607171049939307,
+      "macro_recall": 0.6753271959480039
+    },
+    "sanity": {
+      "label_names": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+      ],
+      "true_distribution": {
+        "akiec": 86,
+        "bcc": 128,
+        "bkl": 267,
+        "df": 36,
+        "mel": 280,
+        "nv": 1678,
+        "vasc": 34
+      },
+      "pred_distribution": {
+        "akiec": 65,
+        "bcc": 196,
+        "bkl": 208,
+        "df": 36,
+        "mel": 301,
+        "nv": 1667,
+        "vasc": 36
+      },
+      "unique_predicted_classes": 7,
+      "collapsed_prediction": false
+    }
+  },
+  "last": {
+    "checkpoint_path": "E:\\Thesis\\skin_fl_q1_v2\\outputs\\checkpoints\\qw_secure_alpha10\\last_qw_secure_alpha10.pth",
+    "metrics": {
+      "accuracy": 0.7469111199681148,
+      "balanced_accuracy": 0.7120590457165499,
+      "macro_f1": 0.659522560910107,
+      "weighted_f1": 0.7639630228691536,
+      "macro_precision": 0.6328745099590626,
+      "macro_recall": 0.7120590457165499
+    },
+    "sanity": {
+      "label_names": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+      ],
+      "true_distribution": {
+        "akiec": 86,
+        "bcc": 128,
+        "bkl": 267,
+        "df": 36,
+        "mel": 280,
+        "nv": 1678,
+        "vasc": 34
+      },
+      "pred_distribution": {
+        "akiec": 115,
+        "bcc": 153,
+        "bkl": 244,
+        "df": 51,
+        "mel": 503,
+        "nv": 1412,
+        "vasc": 31
+      },
+      "unique_predicted_classes": 7,
+      "collapsed_prediction": false
+    }
+  }
+}

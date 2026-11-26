@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.6771929824561403,
+  "macro_f1": 0.46843518644606835,
+  "balanced_accuracy": 0.4763440956397092,
+  "elapsed_seconds": 50.043373700013035,
+  "parameter_transfers": 1417269300,
+  "best_validation_macro_f1": 0.4663246335451996
+}

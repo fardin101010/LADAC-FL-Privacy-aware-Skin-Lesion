@@ -1,0 +1,28 @@
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "clients": 5,
+  "beta": 0.01,
+  "phi": 2,
+  "alpha": 0.5,
+  "seed": 43,
+  "method": "fedlama_epoch",
+  "dataset": "ham",
+  "client_sizes": [
+    1021,
+    1588,
+    559,
+    2652,
+    592
+  ],
+  "split_sizes": [
+    6412,
+    1608,
+    1995
+  ],
+  "aggregation": "uniform",
+  "weighted": true,
+  "scope": "matched frozen-prefix adaptation; FedLAMA synchronizes at epoch boundaries rather than equal SGD-step intervals; FedLWS uses local model deltas as pseudo-gradients; no privacy mechanism"
+}

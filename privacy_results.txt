@@ -1,0 +1,558 @@
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_dp_s42_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "adaptive",
+  "mode": "dp",
+  "seed": 42,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 14172693,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": 1,
+  "sigma": 5,
+  "delta": 1e-05,
+  "ideal_single_run_epsilon": 5.856521769756932,
+  "quantized_sensitivity_bound": 2.0002243914443256,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 152.81376361846924
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_dp_s42_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.28421052631578947,
+  "macro_f1": 0.10812465872148765,
+  "balanced_accuracy": 0.11910918548696196
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_dp_s43_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "adaptive",
+  "mode": "dp",
+  "seed": 43,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 14172693,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": 1,
+  "sigma": 5,
+  "delta": 1e-05,
+  "ideal_single_run_epsilon": 5.856521769756932,
+  "quantized_sensitivity_bound": 2.0002243914443256,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 135.27719068527222
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_dp_s43_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.18195488721804512,
+  "macro_f1": 0.10187861182314847,
+  "balanced_accuracy": 0.1813374001049391
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_dp_s44_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "adaptive",
+  "mode": "dp",
+  "seed": 44,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 14172693,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": 1,
+  "sigma": 5,
+  "delta": 1e-05,
+  "ideal_single_run_epsilon": 5.856521769756932,
+  "quantized_sensitivity_bound": 2.0002243914443256,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 123.83825540542603
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_dp_s44_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.16140350877192983,
+  "macro_f1": 0.07926305186103612,
+  "balanced_accuracy": 0.12948113115516696
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_plain_s42_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "adaptive",
+  "mode": "plain",
+  "seed": 42,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 14172693,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": null,
+  "sigma": null,
+  "delta": null,
+  "ideal_single_run_epsilon": null,
+  "quantized_sensitivity_bound": null,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 77.28681540489197
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_plain_s42_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.7077694235588973,
+  "macro_f1": 0.46298109759094935,
+  "balanced_accuracy": 0.45622180066469015
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_plain_s43_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "adaptive",
+  "mode": "plain",
+  "seed": 43,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 14172693,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": null,
+  "sigma": null,
+  "delta": null,
+  "ideal_single_run_epsilon": null,
+  "quantized_sensitivity_bound": null,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 70.8855972290039
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_plain_s43_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.7293233082706767,
+  "macro_f1": 0.4568215410050411,
+  "balanced_accuracy": 0.44467126514048905
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_plain_s44_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "adaptive",
+  "mode": "plain",
+  "seed": 44,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 14172693,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": null,
+  "sigma": null,
+  "delta": null,
+  "ideal_single_run_epsilon": null,
+  "quantized_sensitivity_bound": null,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 70.03982734680176
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_plain_s44_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.668671679197995,
+  "macro_f1": 0.3627827687068813,
+  "balanced_accuracy": 0.3665000664762821
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_secure_s42_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "adaptive",
+  "mode": "secure",
+  "seed": 42,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 14172693,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": null,
+  "sigma": null,
+  "delta": null,
+  "ideal_single_run_epsilon": null,
+  "quantized_sensitivity_bound": null,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 138.4746949672699
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_secure_s42_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.7042606516290727,
+  "macro_f1": 0.4614048649608587,
+  "balanced_accuracy": 0.45547385750837
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_secure_s43_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "adaptive",
+  "mode": "secure",
+  "seed": 43,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 14172693,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": null,
+  "sigma": null,
+  "delta": null,
+  "ideal_single_run_epsilon": null,
+  "quantized_sensitivity_bound": null,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 121.77160239219666
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_secure_s43_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.7308270676691729,
+  "macro_f1": 0.4527864614006467,
+  "balanced_accuracy": 0.43898899859825086
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_secure_s44_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "adaptive",
+  "mode": "secure",
+  "seed": 44,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 14172693,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": null,
+  "sigma": null,
+  "delta": null,
+  "ideal_single_run_epsilon": null,
+  "quantized_sensitivity_bound": null,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 113.69848227500916
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\adaptive_secure_s44_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.6681704260651629,
+  "macro_f1": 0.36273462836484704,
+  "balanced_accuracy": 0.36639321745395065
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_dp_s42_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "scaffold",
+  "mode": "dp",
+  "seed": 42,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 9448462,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": 1,
+  "sigma": 5,
+  "delta": 1e-05,
+  "ideal_single_run_epsilon": 5.856521769756932,
+  "quantized_sensitivity_bound": 2.0001832148470813,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 101.67160534858704
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_dp_s42_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.14385964912280702,
+  "macro_f1": 0.07771501027187817,
+  "balanced_accuracy": 0.11893278902415474
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_dp_s43_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "scaffold",
+  "mode": "dp",
+  "seed": 43,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 9448462,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": 1,
+  "sigma": 5,
+  "delta": 1e-05,
+  "ideal_single_run_epsilon": 5.856521769756932,
+  "quantized_sensitivity_bound": 2.0001832148470813,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 110.21199703216553
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_dp_s43_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.21503759398496242,
+  "macro_f1": 0.1193670394075519,
+  "balanced_accuracy": 0.19512956392602457
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_dp_s44_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "scaffold",
+  "mode": "dp",
+  "seed": 44,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 9448462,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": 1,
+  "sigma": 5,
+  "delta": 1e-05,
+  "ideal_single_run_epsilon": 5.856521769756932,
+  "quantized_sensitivity_bound": 2.0001832148470813,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 95.99526715278625
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_dp_s44_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.14486215538847116,
+  "macro_f1": 0.06800728472981388,
+  "balanced_accuracy": 0.11836861274711051
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_plain_s42_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "scaffold",
+  "mode": "plain",
+  "seed": 42,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 9448462,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": null,
+  "sigma": null,
+  "delta": null,
+  "ideal_single_run_epsilon": null,
+  "quantized_sensitivity_bound": null,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 52.20496869087219
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_plain_s42_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.7162907268170426,
+  "macro_f1": 0.4793539715042696,
+  "balanced_accuracy": 0.46825170050108367
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_plain_s43_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "scaffold",
+  "mode": "plain",
+  "seed": 43,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 9448462,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": null,
+  "sigma": null,
+  "delta": null,
+  "ideal_single_run_epsilon": null,
+  "quantized_sensitivity_bound": null,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 65.8281946182251
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_plain_s43_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.7363408521303259,
+  "macro_f1": 0.4612351193646543,
+  "balanced_accuracy": 0.43970517500108536
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_plain_s44_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "scaffold",
+  "mode": "plain",
+  "seed": 44,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 9448462,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": null,
+  "sigma": null,
+  "delta": null,
+  "ideal_single_run_epsilon": null,
+  "quantized_sensitivity_bound": null,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 69.2815911769867
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_plain_s44_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.6536340852130326,
+  "macro_f1": 0.3478500783007186,
+  "balanced_accuracy": 0.35841322980309204
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_secure_s42_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "scaffold",
+  "mode": "secure",
+  "seed": 42,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 9448462,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": null,
+  "sigma": null,
+  "delta": null,
+  "ideal_single_run_epsilon": null,
+  "quantized_sensitivity_bound": null,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 81.43645334243774
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_secure_s42_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.7102756892230576,
+  "macro_f1": 0.47360230234305556,
+  "balanced_accuracy": 0.4606024213651751
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_secure_s43_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "scaffold",
+  "mode": "secure",
+  "seed": 43,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 9448462,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": null,
+  "sigma": null,
+  "delta": null,
+  "ideal_single_run_epsilon": null,
+  "quantized_sensitivity_bound": null,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 104.37790489196777
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_secure_s43_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.7358395989974937,
+  "macro_f1": 0.46033217005171434,
+  "balanced_accuracy": 0.4385014080339018
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_secure_s44_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\config.json
+{
+  "method": "scaffold",
+  "mode": "secure",
+  "seed": 44,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 9448462,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": null,
+  "sigma": null,
+  "delta": null,
+  "ideal_single_run_epsilon": null,
+  "quantized_sensitivity_bound": null,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 101.9887101650238
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\privacy_training\scaffold_secure_s44_r30_a0.5_lr0.003_b32_size112_C1_sigma5_delta1e-05\test.json
+{
+  "accuracy": 0.6581453634085213,
+  "macro_f1": 0.354685936801365,
+  "balanced_accuracy": 0.36070005596371696
+}

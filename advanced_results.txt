@@ -1,0 +1,480 @@
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\ham\fedlama_epoch_a0.5_s42_r30\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "clients": 5,
+  "beta": 0.01,
+  "phi": 2,
+  "alpha": 0.5,
+  "seed": 42,
+  "method": "fedlama_epoch",
+  "dataset": "ham",
+  "client_sizes": [
+    3188,
+    149,
+    1987,
+    329,
+    759
+  ],
+  "split_sizes": [
+    6412,
+    1608,
+    1995
+  ],
+  "aggregation": "uniform",
+  "weighted": true,
+  "scope": "matched frozen-prefix adaptation; FedLAMA synchronizes at epoch boundaries rather than equal SGD-step intervals; FedLWS uses local model deltas as pseudo-gradients; no privacy mechanism"
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\ham\fedlama_epoch_a0.5_s42_r30\test.json
+{
+  "accuracy": 0.6240601503759399,
+  "macro_f1": 0.43224898152114294,
+  "balanced_accuracy": 0.5090941159090858,
+  "elapsed_seconds": 36.960753999999724,
+  "parameter_transfers": 1086896180,
+  "best_validation_macro_f1": 0.4181429744985164
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\ham\fedlama_epoch_a0.5_s43_r30\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "clients": 5,
+  "beta": 0.01,
+  "phi": 2,
+  "alpha": 0.5,
+  "seed": 43,
+  "method": "fedlama_epoch",
+  "dataset": "ham",
+  "client_sizes": [
+    1021,
+    1588,
+    559,
+    2652,
+    592
+  ],
+  "split_sizes": [
+    6412,
+    1608,
+    1995
+  ],
+  "aggregation": "uniform",
+  "weighted": true,
+  "scope": "matched frozen-prefix adaptation; FedLAMA synchronizes at epoch boundaries rather than equal SGD-step intervals; FedLWS uses local model deltas as pseudo-gradients; no privacy mechanism"
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\ham\fedlama_epoch_a0.5_s43_r30\test.json
+{
+  "accuracy": 0.6897243107769424,
+  "macro_f1": 0.5015430618089779,
+  "balanced_accuracy": 0.5305005481427575,
+  "elapsed_seconds": 38.60410630000115,
+  "parameter_transfers": 1086896180,
+  "best_validation_macro_f1": 0.4622071327949272
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\ham\fedlama_epoch_a0.5_s44_r30\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "clients": 5,
+  "beta": 0.01,
+  "phi": 2,
+  "alpha": 0.5,
+  "seed": 44,
+  "method": "fedlama_epoch",
+  "dataset": "ham",
+  "client_sizes": [
+    1080,
+    1167,
+    2566,
+    1412,
+    187
+  ],
+  "split_sizes": [
+    6412,
+    1608,
+    1995
+  ],
+  "aggregation": "uniform",
+  "weighted": true,
+  "scope": "matched frozen-prefix adaptation; FedLAMA synchronizes at epoch boundaries rather than equal SGD-step intervals; FedLWS uses local model deltas as pseudo-gradients; no privacy mechanism"
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\ham\fedlama_epoch_a0.5_s44_r30\test.json
+{
+  "accuracy": 0.6756892230576441,
+  "macro_f1": 0.4668823247071025,
+  "balanced_accuracy": 0.5119688946653626,
+  "elapsed_seconds": 48.695830199998454,
+  "parameter_transfers": 1086896180,
+  "best_validation_macro_f1": 0.4650142368456122
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\ham\fedlws_uniform_a0.5_s42_r30\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "clients": 5,
+  "beta": 0.01,
+  "phi": 2,
+  "alpha": 0.5,
+  "seed": 42,
+  "method": "fedlws_uniform",
+  "dataset": "ham",
+  "client_sizes": [
+    3188,
+    149,
+    1987,
+    329,
+    759
+  ],
+  "split_sizes": [
+    6412,
+    1608,
+    1995
+  ],
+  "aggregation": "uniform",
+  "weighted": true,
+  "scope": "matched frozen-prefix adaptation; FedLAMA synchronizes at epoch boundaries rather than equal SGD-step intervals; FedLWS uses local model deltas as pseudo-gradients; no privacy mechanism"
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\ham\fedlws_uniform_a0.5_s42_r30\test.json
+{
+  "accuracy": 0.5909774436090226,
+  "macro_f1": 0.4396212102823441,
+  "balanced_accuracy": 0.5204911651368874,
+  "elapsed_seconds": 38.87795750000805,
+  "parameter_transfers": 1417269300,
+  "best_validation_macro_f1": 0.4177528863350452
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\ham\fedlws_uniform_a0.5_s43_r30\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "clients": 5,
+  "beta": 0.01,
+  "phi": 2,
+  "alpha": 0.5,
+  "seed": 43,
+  "method": "fedlws_uniform",
+  "dataset": "ham",
+  "client_sizes": [
+    1021,
+    1588,
+    559,
+    2652,
+    592
+  ],
+  "split_sizes": [
+    6412,
+    1608,
+    1995
+  ],
+  "aggregation": "uniform",
+  "weighted": true,
+  "scope": "matched frozen-prefix adaptation; FedLAMA synchronizes at epoch boundaries rather than equal SGD-step intervals; FedLWS uses local model deltas as pseudo-gradients; no privacy mechanism"
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\ham\fedlws_uniform_a0.5_s43_r30\test.json
+{
+  "accuracy": 0.6907268170426065,
+  "macro_f1": 0.49901790116417594,
+  "balanced_accuracy": 0.5285169477443141,
+  "elapsed_seconds": 46.14935589999368,
+  "parameter_transfers": 1417269300,
+  "best_validation_macro_f1": 0.4656639226218814
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\ham\fedlws_uniform_a0.5_s44_r30\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "clients": 5,
+  "beta": 0.01,
+  "phi": 2,
+  "alpha": 0.5,
+  "seed": 44,
+  "method": "fedlws_uniform",
+  "dataset": "ham",
+  "client_sizes": [
+    1080,
+    1167,
+    2566,
+    1412,
+    187
+  ],
+  "split_sizes": [
+    6412,
+    1608,
+    1995
+  ],
+  "aggregation": "uniform",
+  "weighted": true,
+  "scope": "matched frozen-prefix adaptation; FedLAMA synchronizes at epoch boundaries rather than equal SGD-step intervals; FedLWS uses local model deltas as pseudo-gradients; no privacy mechanism"
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\ham\fedlws_uniform_a0.5_s44_r30\test.json
+{
+  "accuracy": 0.6771929824561403,
+  "macro_f1": 0.46843518644606835,
+  "balanced_accuracy": 0.4763440956397092,
+  "elapsed_seconds": 50.043373700013035,
+  "parameter_transfers": 1417269300,
+  "best_validation_macro_f1": 0.4663246335451996
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\pad\fedlama_epoch_a0.5_s42_r30\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "clients": 5,
+  "beta": 0.01,
+  "phi": 2,
+  "alpha": 0.5,
+  "seed": 42,
+  "method": "fedlama_epoch",
+  "dataset": "pad",
+  "client_sizes": [
+    402,
+    353,
+    168,
+    281,
+    271
+  ],
+  "split_sizes": [
+    1475,
+    362,
+    461
+  ],
+  "aggregation": "uniform",
+  "weighted": true,
+  "scope": "matched frozen-prefix adaptation; FedLAMA synchronizes at epoch boundaries rather than equal SGD-step intervals; FedLWS uses local model deltas as pseudo-gradients; no privacy mechanism"
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\pad\fedlama_epoch_a0.5_s42_r30\test.json
+{
+  "accuracy": 0.5379609544468547,
+  "macro_f1": 0.4683904402601231,
+  "balanced_accuracy": 0.5128525694252393,
+  "elapsed_seconds": 13.367462299996987,
+  "parameter_transfers": 1086752520,
+  "best_validation_macro_f1": 0.5187479111348089
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\pad\fedlama_epoch_a0.5_s43_r30\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "clients": 5,
+  "beta": 0.01,
+  "phi": 2,
+  "alpha": 0.5,
+  "seed": 43,
+  "method": "fedlama_epoch",
+  "dataset": "pad",
+  "client_sizes": [
+    397,
+    284,
+    91,
+    252,
+    451
+  ],
+  "split_sizes": [
+    1475,
+    362,
+    461
+  ],
+  "aggregation": "uniform",
+  "weighted": true,
+  "scope": "matched frozen-prefix adaptation; FedLAMA synchronizes at epoch boundaries rather than equal SGD-step intervals; FedLWS uses local model deltas as pseudo-gradients; no privacy mechanism"
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\pad\fedlama_epoch_a0.5_s43_r30\test.json
+{
+  "accuracy": 0.5097613882863341,
+  "macro_f1": 0.43214665724163076,
+  "balanced_accuracy": 0.4655227293856517,
+  "elapsed_seconds": 12.469580499993754,
+  "parameter_transfers": 1086742280,
+  "best_validation_macro_f1": 0.5477374943480641
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\pad\fedlama_epoch_a0.5_s44_r30\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "clients": 5,
+  "beta": 0.01,
+  "phi": 2,
+  "alpha": 0.5,
+  "seed": 44,
+  "method": "fedlama_epoch",
+  "dataset": "pad",
+  "client_sizes": [
+    236,
+    257,
+    427,
+    457,
+    98
+  ],
+  "split_sizes": [
+    1475,
+    362,
+    461
+  ],
+  "aggregation": "uniform",
+  "weighted": true,
+  "scope": "matched frozen-prefix adaptation; FedLAMA synchronizes at epoch boundaries rather than equal SGD-step intervals; FedLWS uses local model deltas as pseudo-gradients; no privacy mechanism"
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\pad\fedlama_epoch_a0.5_s44_r30\test.json
+{
+  "accuracy": 0.49891540130151846,
+  "macro_f1": 0.4506284696177287,
+  "balanced_accuracy": 0.5086885411155222,
+  "elapsed_seconds": 13.593775899993489,
+  "parameter_transfers": 1086752520,
+  "best_validation_macro_f1": 0.5455325679594861
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\pad\fedlws_uniform_a0.5_s42_r30\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "clients": 5,
+  "beta": 0.01,
+  "phi": 2,
+  "alpha": 0.5,
+  "seed": 42,
+  "method": "fedlws_uniform",
+  "dataset": "pad",
+  "client_sizes": [
+    402,
+    353,
+    168,
+    281,
+    271
+  ],
+  "split_sizes": [
+    1475,
+    362,
+    461
+  ],
+  "aggregation": "uniform",
+  "weighted": true,
+  "scope": "matched frozen-prefix adaptation; FedLAMA synchronizes at epoch boundaries rather than equal SGD-step intervals; FedLWS uses local model deltas as pseudo-gradients; no privacy mechanism"
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\pad\fedlws_uniform_a0.5_s42_r30\test.json
+{
+  "accuracy": 0.4924078091106291,
+  "macro_f1": 0.4591145835062729,
+  "balanced_accuracy": 0.5036129608295157,
+  "elapsed_seconds": 13.368593899998814,
+  "parameter_transfers": 1417115400,
+  "best_validation_macro_f1": 0.5185136754930805
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\pad\fedlws_uniform_a0.5_s43_r30\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "clients": 5,
+  "beta": 0.01,
+  "phi": 2,
+  "alpha": 0.5,
+  "seed": 43,
+  "method": "fedlws_uniform",
+  "dataset": "pad",
+  "client_sizes": [
+    397,
+    284,
+    91,
+    252,
+    451
+  ],
+  "split_sizes": [
+    1475,
+    362,
+    461
+  ],
+  "aggregation": "uniform",
+  "weighted": true,
+  "scope": "matched frozen-prefix adaptation; FedLAMA synchronizes at epoch boundaries rather than equal SGD-step intervals; FedLWS uses local model deltas as pseudo-gradients; no privacy mechanism"
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\pad\fedlws_uniform_a0.5_s43_r30\test.json
+{
+  "accuracy": 0.5097613882863341,
+  "macro_f1": 0.4341530798894551,
+  "balanced_accuracy": 0.475927843882927,
+  "elapsed_seconds": 13.64641390000179,
+  "parameter_transfers": 1417115400,
+  "best_validation_macro_f1": 0.5686981688462526
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\pad\fedlws_uniform_a0.5_s44_r30\config.json
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "clients": 5,
+  "beta": 0.01,
+  "phi": 2,
+  "alpha": 0.5,
+  "seed": 44,
+  "method": "fedlws_uniform",
+  "dataset": "pad",
+  "client_sizes": [
+    236,
+    257,
+    427,
+    457,
+    98
+  ],
+  "split_sizes": [
+    1475,
+    362,
+    461
+  ],
+  "aggregation": "uniform",
+  "weighted": true,
+  "scope": "matched frozen-prefix adaptation; FedLAMA synchronizes at epoch boundaries rather than equal SGD-step intervals; FedLWS uses local model deltas as pseudo-gradients; no privacy mechanism"
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\remaining_outputs\advanced\pad\fedlws_uniform_a0.5_s44_r30\test.json
+{
+  "accuracy": 0.5292841648590022,
+  "macro_f1": 0.47242982461965544,
+  "balanced_accuracy": 0.5249722199413832,
+  "elapsed_seconds": 14.016667700008838,
+  "parameter_transfers": 1417115400,
+  "best_validation_macro_f1": 0.5511429600868366
+}

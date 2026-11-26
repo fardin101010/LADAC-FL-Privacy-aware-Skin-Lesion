@@ -1,0 +1,13 @@
+{
+  "scope": "synthetic fixed-point aggregate recovery; theoretical continuous Gaussian budget only, no end-to-end DP or deployed cryptography",
+  "clients": 5,
+  "max_quantization_error": 1.2251648334737908e-06,
+  "joint_clip_norm": 1.0,
+  "replacement_sensitivity_continuous": 2.0,
+  "sigma_multiplier": 5.0,
+  "rounds": 30,
+  "delta": 1e-05,
+  "theoretical_epsilon_zcdp": 5.856521769756932,
+  "synthetic_noisy_output_norm": 37.75611526915932,
+  "conditions": "fixed client membership, full participation, all released model/control/direction data jointly clipped, trusted noise mechanism, no raw statistics or private validation leakage. Fixed-point sensitivity and finite-precision noise need separate analysis."
+}

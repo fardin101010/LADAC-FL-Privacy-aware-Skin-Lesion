@@ -1,0 +1,12 @@
+SCAFFOLD Secure Alpha 1.0 Final Summary
+================================
+Selected checkpoint type: best
+Checkpoint used: outputs/checkpoints\scaffold_secure_alpha10\best_scaffold_secure_alpha10.pth
+Accuracy: 0.110403
+Balanced Accuracy: 0.166478
+Macro F1: 0.048462
+Weighted F1: 0.029228
+Macro Precision: 0.311701
+Macro Recall: 0.166478
+Unique predicted classes: 6
+Collapsed prediction: False

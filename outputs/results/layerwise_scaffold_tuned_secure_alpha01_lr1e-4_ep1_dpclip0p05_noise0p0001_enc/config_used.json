@@ -1,0 +1,53 @@
+{
+    "experiment_name": "layerwise_scaffold_tuned_secure_alpha01_lr1e-4_ep1_dpclip0p05_noise0p0001_enc",
+    "method": "layerwise_scaffold_tuned_secure",
+    "alpha_dir": "alpha_0_1",
+    "rounds": 10,
+    "local_epochs": 1,
+    "local_lr": 0.0001,
+    "server_lr": 1.0,
+    "batch_size": 32,
+    "weight_decay": 0.0001,
+    "use_class_weights": true,
+    "use_centralized_init": true,
+    "loaded_centralized_init": true,
+    "freeze_batchnorm": true,
+    "dp_enabled": true,
+    "dp_clip_norm": 0.05,
+    "dp_noise_multiplier": 0.0001,
+    "dp_noise_std": 5e-06,
+    "encryption_enabled": true,
+    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+    "dp_applied_to": "model_delta_only",
+    "control_variate_delta": "encrypted_but_not_noised",
+    "layer_groups": [
+        "bn1",
+        "conv1",
+        "fc",
+        "layer1",
+        "layer2",
+        "layer3",
+        "layer4"
+    ],
+    "layer_beta_init": {
+        "bn1": 1.0,
+        "conv1": 1.0,
+        "fc": 1.0,
+        "layer1": 1.0,
+        "layer2": 1.0,
+        "layer3": 1.0,
+        "layer4": 1.0
+    },
+    "layer_beta_min": 0.5,
+    "layer_beta_max": 1.5,
+    "layer_beta_sensitivity": 0.5,
+    "label_order": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+    ]
+}

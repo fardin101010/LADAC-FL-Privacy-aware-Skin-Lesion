@@ -1,0 +1,12 @@
+Quality Weighted Secure Alpha 1.0 Final Summary
+================================
+Selected checkpoint type: best
+Checkpoint used: E:\Thesis\skin_fl_q1_v2\outputs\checkpoints\qw_secure_alpha10\best_qw_secure_alpha10.pth
+Accuracy: 0.801913
+Balanced Accuracy: 0.675327
+Macro F1: 0.660604
+Weighted F1: 0.800537
+Macro Precision: 0.660717
+Macro Recall: 0.675327
+Unique predicted classes: 7
+Collapsed prediction: False

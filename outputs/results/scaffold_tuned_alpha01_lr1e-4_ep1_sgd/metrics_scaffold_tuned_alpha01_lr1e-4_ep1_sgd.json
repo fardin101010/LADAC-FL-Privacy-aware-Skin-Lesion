@@ -1,0 +1,8 @@
+{
+    "best_round": 1,
+    "best_macro_f1": 0.9827310164599591,
+    "final_accuracy": 0.9634065202927479,
+    "final_macro_f1": 0.9663611553721999,
+    "final_weighted_f1": 0.9641341206605493,
+    "final_val_loss": 0.06470058371293708
+}

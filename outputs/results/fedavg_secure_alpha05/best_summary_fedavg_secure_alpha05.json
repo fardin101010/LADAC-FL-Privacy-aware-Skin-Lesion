@@ -1,0 +1,13 @@
+{
+  "run_name": "fedavg_secure_alpha05",
+  "alpha_tag": "0_5",
+  "aggregation_type": "fedavg",
+  "best_round": 10,
+  "best_global_macro_f1": 0.622445361199184,
+  "best_global_accuracy": 0.7736149860502192,
+  "best_checkpoint": "E:\\Thesis\\skin_fl_q1_v2\\outputs\\checkpoints\\fedavg_secure_alpha05\\best_fedavg_secure_alpha05.pth",
+  "last_checkpoint": "E:\\Thesis\\skin_fl_q1_v2\\outputs\\checkpoints\\fedavg_secure_alpha05\\last_fedavg_secure_alpha05.pth",
+  "warm_start_path": "E:\\Thesis\\skin_fl_q1_v2\\outputs\\checkpoints\\best_federated_fedavg_alpha_0_5.pth",
+  "history_path": "E:\\Thesis\\skin_fl_q1_v2\\outputs\\results\\fedavg_secure_alpha05\\history_fedavg_secure_alpha05.json",
+  "selection_rule": "best non-collapsed round by global_macro_f1, tie-break by global_accuracy"
+}

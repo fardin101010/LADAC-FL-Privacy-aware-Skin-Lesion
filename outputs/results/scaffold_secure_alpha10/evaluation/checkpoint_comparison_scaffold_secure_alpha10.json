@@ -1,0 +1,80 @@
+{
+  "best": {
+    "checkpoint_path": "outputs/checkpoints\\scaffold_secure_alpha10\\best_scaffold_secure_alpha10.pth",
+    "metrics": {
+      "accuracy": 0.11040255081705859,
+      "balanced_accuracy": 0.16647750039505507,
+      "macro_f1": 0.04846171443167256,
+      "weighted_f1": 0.029228383052856848,
+      "macro_precision": 0.3117007956702613,
+      "macro_recall": 0.16647750039505507
+    },
+    "sanity": {
+      "label_names": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+      ],
+      "true_distribution": {
+        "akiec": 86,
+        "bcc": 128,
+        "bkl": 267,
+        "df": 36,
+        "mel": 280,
+        "nv": 1678,
+        "vasc": 34
+      },
+      "pred_distribution": {
+        "akiec": 3,
+        "bcc": 2,
+        "bkl": 2358,
+        "df": 135,
+        "mel": 5,
+        "nv": 6
+      },
+      "unique_predicted_classes": 6,
+      "collapsed_prediction": false
+    }
+  },
+  "last": {
+    "checkpoint_path": "outputs/checkpoints\\scaffold_secure_alpha10\\last_scaffold_secure_alpha10.pth",
+    "metrics": {
+      "accuracy": 0.03387803905938621,
+      "balanced_accuracy": 0.16785714285714287,
+      "macro_f1": 0.037226890756302526,
+      "weighted_f1": 0.02616369305793262,
+      "macro_precision": 0.050451351554099674,
+      "macro_recall": 0.16785714285714287
+    },
+    "sanity": {
+      "label_names": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+      ],
+      "true_distribution": {
+        "akiec": 86,
+        "bcc": 128,
+        "bkl": 267,
+        "df": 36,
+        "mel": 280,
+        "nv": 1678,
+        "vasc": 34
+      },
+      "pred_distribution": {
+        "df": 2364,
+        "mel": 145
+      },
+      "unique_predicted_classes": 2,
+      "collapsed_prediction": false
+    }
+  }
+}

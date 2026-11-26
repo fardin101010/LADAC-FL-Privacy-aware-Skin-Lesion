@@ -1,0 +1,472 @@
+[
+    {
+        "round": 1,
+        "train_loss": 0.32010592599900584,
+        "val_loss": 0.03733344383548916,
+        "accuracy": 0.980718085106383,
+        "macro_f1": 0.9788304353237526,
+        "weighted_f1": 0.9810821164612211,
+        "unique_predicted_classes": 7,
+        "collapsed_prediction": false,
+        "avg_model_delta_norm_after_dp": 0.011139493474674559,
+        "server_control_norm": 1.6125324751716374,
+        "mean_client_control_norm": 3.5519478566561675,
+        "max_client_control_norm": 6.427461456145726,
+        "client_train_losses": [
+            0.30994572363967804,
+            0.711056517578705,
+            0.30471616556515563,
+            0.16978623059048842,
+            0.1962340313308644
+        ],
+        "client_sample_counts": [
+            2527,
+            684,
+            1110,
+            621,
+            1060
+        ],
+        "client_step_counts": [
+            79,
+            22,
+            35,
+            20,
+            34
+        ],
+        "mean_raw_delta_norm": 0.011794287749120617,
+        "mean_clip_coef": 1.0,
+        "mean_noised_delta_norm": 0.02072624643421966,
+        "layer_betas_used_this_round": {
+            "conv1": 0.8185133332494121,
+            "bn1": 0.5215628537850325,
+            "layer1": 0.7740709589150956,
+            "layer2": 0.7493743025722015,
+            "layer3": 0.8047940876982365,
+            "layer4": 0.840669649115116,
+            "fc": 1.5
+        }
+    },
+    {
+        "round": 2,
+        "train_loss": 0.2905096418482786,
+        "val_loss": 0.03793168250945684,
+        "accuracy": 0.9800531914893617,
+        "macro_f1": 0.9778087352310996,
+        "weighted_f1": 0.9803837744293676,
+        "unique_predicted_classes": 7,
+        "collapsed_prediction": false,
+        "avg_model_delta_norm_after_dp": 0.013373627045586268,
+        "server_control_norm": 1.5715986449493082,
+        "mean_client_control_norm": 3.2932244335390086,
+        "max_client_control_norm": 5.83305377868648,
+        "client_train_losses": [
+            0.2627412119919385,
+            0.6775273816627368,
+            0.3348459749071448,
+            0.13216804443062216,
+            0.1533091612019629
+        ],
+        "client_sample_counts": [
+            2527,
+            684,
+            1110,
+            621,
+            1060
+        ],
+        "client_step_counts": [
+            79,
+            22,
+            35,
+            20,
+            34
+        ],
+        "mean_raw_delta_norm": 0.011634134112053237,
+        "mean_clip_coef": 1.0,
+        "mean_noised_delta_norm": 0.020746418990822066,
+        "layer_betas_used_this_round": {
+            "conv1": 0.5881994821128385,
+            "bn1": 0.5065343785290816,
+            "layer1": 0.6392455166522821,
+            "layer2": 0.7268797243220254,
+            "layer3": 0.8235441567851585,
+            "layer4": 0.7950964196683272,
+            "fc": 1.5
+        }
+    },
+    {
+        "round": 3,
+        "train_loss": 0.32496478552571617,
+        "val_loss": 0.0380655241436003,
+        "accuracy": 0.9800531914893617,
+        "macro_f1": 0.9778087352310996,
+        "weighted_f1": 0.9803837744293676,
+        "unique_predicted_classes": 7,
+        "collapsed_prediction": false,
+        "avg_model_delta_norm_after_dp": 0.011362450142687356,
+        "server_control_norm": 1.5360169351085027,
+        "mean_client_control_norm": 3.5425734925249586,
+        "max_client_control_norm": 6.575814386647501,
+        "client_train_losses": [
+            0.2794043359475311,
+            0.72055476607635,
+            0.3263051825332212,
+            0.15703503456380632,
+            0.2752895440695421
+        ],
+        "client_sample_counts": [
+            2527,
+            684,
+            1110,
+            621,
+            1060
+        ],
+        "client_step_counts": [
+            79,
+            22,
+            35,
+            20,
+            34
+        ],
+        "mean_raw_delta_norm": 0.00985598366284399,
+        "mean_clip_coef": 1.0,
+        "mean_noised_delta_norm": 0.019632156037834518,
+        "layer_betas_used_this_round": {
+            "conv1": 0.7632983253139303,
+            "bn1": 0.5235378437789162,
+            "layer1": 0.9559734599202647,
+            "layer2": 1.1536953513784822,
+            "layer3": 1.4192939070213741,
+            "layer4": 1.2616133986948004,
+            "fc": 0.9225877138922315
+        }
+    },
+    {
+        "round": 4,
+        "train_loss": 0.2872721694288195,
+        "val_loss": 0.03878015631957207,
+        "accuracy": 0.9793882978723404,
+        "macro_f1": 0.9748283177570997,
+        "weighted_f1": 0.9797436751572828,
+        "unique_predicted_classes": 7,
+        "collapsed_prediction": false,
+        "avg_model_delta_norm_after_dp": 0.011929481713205263,
+        "server_control_norm": 1.2274877097690569,
+        "mean_client_control_norm": 3.1393994436931747,
+        "max_client_control_norm": 5.7207704810673405,
+        "client_train_losses": [
+            0.29452021007227436,
+            0.5599450047253168,
+            0.2830803352433282,
+            0.16108638912007428,
+            0.17235734628618887
+        ],
+        "client_sample_counts": [
+            2527,
+            684,
+            1110,
+            621,
+            1060
+        ],
+        "client_step_counts": [
+            79,
+            22,
+            35,
+            20,
+            34
+        ],
+        "mean_raw_delta_norm": 0.01153198055077906,
+        "mean_clip_coef": 1.0,
+        "mean_noised_delta_norm": 0.020581164836743777,
+        "layer_betas_used_this_round": {
+            "conv1": 0.6437043619209608,
+            "bn1": 0.5092273022406509,
+            "layer1": 0.9120037386723314,
+            "layer2": 1.2084056139127939,
+            "layer3": 1.5,
+            "layer4": 1.3596926026193699,
+            "fc": 0.7072881204219242
+        }
+    },
+    {
+        "round": 5,
+        "train_loss": 0.31114389362376615,
+        "val_loss": 0.03914146635934037,
+        "accuracy": 0.9800531914893617,
+        "macro_f1": 0.9752810535270632,
+        "weighted_f1": 0.9803811889312498,
+        "unique_predicted_classes": 7,
+        "collapsed_prediction": false,
+        "avg_model_delta_norm_after_dp": 0.011295980617645545,
+        "server_control_norm": 1.241865077326437,
+        "mean_client_control_norm": 3.5773625184319884,
+        "max_client_control_norm": 6.477889928710258,
+        "client_train_losses": [
+            0.3040998284411987,
+            0.6252714227340375,
+            0.34847725930514634,
+            0.19554705176976375,
+            0.15386344616143208
+        ],
+        "client_sample_counts": [
+            2527,
+            684,
+            1110,
+            621,
+            1060
+        ],
+        "client_step_counts": [
+            79,
+            22,
+            35,
+            20,
+            34
+        ],
+        "mean_raw_delta_norm": 0.01071910017266759,
+        "mean_clip_coef": 1.0,
+        "mean_noised_delta_norm": 0.020053145848417008,
+        "layer_betas_used_this_round": {
+            "conv1": 0.6051580427067647,
+            "bn1": 0.5179055724378105,
+            "layer1": 0.9234644736508801,
+            "layer2": 1.1271886686280435,
+            "layer3": 1.5,
+            "layer4": 1.3564754115115059,
+            "fc": 0.7552268370849731
+        }
+    },
+    {
+        "round": 6,
+        "train_loss": 0.3071961343407591,
+        "val_loss": 0.03969710583066657,
+        "accuracy": 0.9787234042553191,
+        "macro_f1": 0.9743412166113478,
+        "weighted_f1": 0.9790791624607312,
+        "unique_predicted_classes": 7,
+        "collapsed_prediction": false,
+        "avg_model_delta_norm_after_dp": 0.011743886647138307,
+        "server_control_norm": 1.3480041491495058,
+        "mean_client_control_norm": 3.657263971454475,
+        "max_client_control_norm": 6.908128193432591,
+        "client_train_losses": [
+            0.2998268316633672,
+            0.5963171685648243,
+            0.31376781093107686,
+            0.18370209430342904,
+            0.20366658557136103
+        ],
+        "client_sample_counts": [
+            2527,
+            684,
+            1110,
+            621,
+            1060
+        ],
+        "client_step_counts": [
+            79,
+            22,
+            35,
+            20,
+            34
+        ],
+        "mean_raw_delta_norm": 0.010944709536301597,
+        "mean_clip_coef": 1.0,
+        "mean_noised_delta_norm": 0.02023757230683968,
+        "layer_betas_used_this_round": {
+            "conv1": 0.6407197893066326,
+            "bn1": 0.5134593320438336,
+            "layer1": 0.8870636448792273,
+            "layer2": 1.0983055067789382,
+            "layer3": 1.5,
+            "layer4": 1.252559188152353,
+            "fc": 0.9033931808656097
+        }
+    },
+    {
+        "round": 7,
+        "train_loss": 0.28554363119993476,
+        "val_loss": 0.040341416091479836,
+        "accuracy": 0.9787234042553191,
+        "macro_f1": 0.9743412166113478,
+        "weighted_f1": 0.9790791624607312,
+        "unique_predicted_classes": 7,
+        "collapsed_prediction": false,
+        "avg_model_delta_norm_after_dp": 0.011715986607545798,
+        "server_control_norm": 1.0986864129806104,
+        "mean_client_control_norm": 3.2006682272904428,
+        "max_client_control_norm": 5.479285774278267,
+        "client_train_losses": [
+            0.2687026203580888,
+            0.6289103733517273,
+            0.25479150798406686,
+            0.1656025873674095,
+            0.2065932800255294
+        ],
+        "client_sample_counts": [
+            2527,
+            684,
+            1110,
+            621,
+            1060
+        ],
+        "client_step_counts": [
+            79,
+            22,
+            35,
+            20,
+            34
+        ],
+        "mean_raw_delta_norm": 0.010755185128827841,
+        "mean_clip_coef": 1.0,
+        "mean_noised_delta_norm": 0.020174759711696126,
+        "layer_betas_used_this_round": {
+            "conv1": 0.5792976632431108,
+            "bn1": 0.5100492610024754,
+            "layer1": 0.8166580076655541,
+            "layer2": 1.0184349455392212,
+            "layer3": 1.5,
+            "layer4": 1.102562018544291,
+            "fc": 1.3466501924745125
+        }
+    },
+    {
+        "round": 8,
+        "train_loss": 0.2752768013903158,
+        "val_loss": 0.041817598226306804,
+        "accuracy": 0.9780585106382979,
+        "macro_f1": 0.9738904663933605,
+        "weighted_f1": 0.9784426154048054,
+        "unique_predicted_classes": 7,
+        "collapsed_prediction": false,
+        "avg_model_delta_norm_after_dp": 0.012156190439743865,
+        "server_control_norm": 1.0670013300780326,
+        "mean_client_control_norm": 2.548077213343974,
+        "max_client_control_norm": 4.139487093722047,
+        "client_train_losses": [
+            0.29821227487953555,
+            0.5629609635001734,
+            0.24653403528101808,
+            0.09970761650810303,
+            0.16791739177029089
+        ],
+        "client_sample_counts": [
+            2527,
+            684,
+            1110,
+            621,
+            1060
+        ],
+        "client_step_counts": [
+            79,
+            22,
+            35,
+            20,
+            34
+        ],
+        "mean_raw_delta_norm": 0.010341668870094706,
+        "mean_clip_coef": 1.0,
+        "mean_noised_delta_norm": 0.020030472853227302,
+        "layer_betas_used_this_round": {
+            "conv1": 0.6123494036525052,
+            "bn1": 0.5078461268549858,
+            "layer1": 0.6789817061385011,
+            "layer2": 0.7896142195587325,
+            "layer3": 1.1767350971148103,
+            "layer4": 0.8153537541436462,
+            "fc": 1.5
+        }
+    },
+    {
+        "round": 9,
+        "train_loss": 0.2757347527517751,
+        "val_loss": 0.04227625779891783,
+        "accuracy": 0.9773936170212766,
+        "macro_f1": 0.9734056455288679,
+        "weighted_f1": 0.9777792976348307,
+        "unique_predicted_classes": 7,
+        "collapsed_prediction": false,
+        "avg_model_delta_norm_after_dp": 0.010351751846650641,
+        "server_control_norm": 1.1679976729047798,
+        "mean_client_control_norm": 3.0113575746187236,
+        "max_client_control_norm": 4.306933579623173,
+        "client_train_losses": [
+            0.26579551579785243,
+            0.5330563281711779,
+            0.23560352702667048,
+            0.2703444581964742,
+            0.1785663826285668
+        ],
+        "client_sample_counts": [
+            2527,
+            684,
+            1110,
+            621,
+            1060
+        ],
+        "client_step_counts": [
+            79,
+            22,
+            35,
+            20,
+            34
+        ],
+        "mean_raw_delta_norm": 0.008768327991294712,
+        "mean_clip_coef": 1.0,
+        "mean_noised_delta_norm": 0.018966873215317294,
+        "layer_betas_used_this_round": {
+            "conv1": 0.7131573814409412,
+            "bn1": 0.5330783793741667,
+            "layer1": 0.8067570338103588,
+            "layer2": 1.0363016034108639,
+            "layer3": 1.5,
+            "layer4": 1.081177464017196,
+            "fc": 0.8377510932189306
+        }
+    },
+    {
+        "round": 10,
+        "train_loss": 0.2700592359972969,
+        "val_loss": 0.04360287834827025,
+        "accuracy": 0.9753989361702128,
+        "macro_f1": 0.9695417964958394,
+        "weighted_f1": 0.975816456053783,
+        "unique_predicted_classes": 7,
+        "collapsed_prediction": false,
+        "avg_model_delta_norm_after_dp": 0.011346719393177176,
+        "server_control_norm": 1.4395543256155603,
+        "mean_client_control_norm": 3.6918306489426214,
+        "max_client_control_norm": 4.865580169302254,
+        "client_train_losses": [
+            0.2655304010484263,
+            0.5108934113679574,
+            0.22465923184210115,
+            0.22505550616797235,
+            0.19935651033554436
+        ],
+        "client_sample_counts": [
+            2527,
+            684,
+            1110,
+            621,
+            1060
+        ],
+        "client_step_counts": [
+            79,
+            22,
+            35,
+            20,
+            34
+        ],
+        "mean_raw_delta_norm": 0.011535566158919663,
+        "mean_clip_coef": 1.0,
+        "mean_noised_delta_norm": 0.0205842929987405,
+        "layer_betas_used_this_round": {
+            "conv1": 0.7797210570664181,
+            "bn1": 0.5291973689155085,
+            "layer1": 1.0290053877458094,
+            "layer2": 1.1977399586739645,
+            "layer3": 1.4823667779657006,
+            "layer4": 1.2226618847211537,
+            "fc": 0.7593075649114449
+        }
+    }
+]

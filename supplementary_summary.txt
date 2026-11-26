@@ -1,0 +1,1077 @@
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s42_r30_size112_lr0.003_mu0.01_weightedFalse_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": false,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 42,
+  "method": "adaptive",
+  "client_sizes": [
+    124,
+    4283,
+    1114,
+    168,
+    723
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s42_r30_size112_lr0.003_mu0.01_weightedFalse_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.32280701754385965,
+  "macro_f1": 0.18757135550590903,
+  "balanced_accuracy": 0.23705144047597176
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsTrue_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": true,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 42,
+  "method": "adaptive",
+  "client_sizes": [
+    124,
+    4283,
+    1114,
+    168,
+    723
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsTrue_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5649122807017544,
+  "macro_f1": 0.38556179037793126,
+  "balanced_accuracy": 0.48799083994936643
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNTrue_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": true,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 42,
+  "method": "adaptive",
+  "client_sizes": [
+    124,
+    4283,
+    1114,
+    168,
+    723
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNTrue_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.36040100250626567,
+  "macro_f1": 0.27897341624410676,
+  "balanced_accuracy": 0.40028742197278205
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s43_r30_size112_lr0.003_mu0.01_weightedFalse_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": false,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 43,
+  "method": "adaptive",
+  "client_sizes": [
+    51,
+    2540,
+    2324,
+    158,
+    1339
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s43_r30_size112_lr0.003_mu0.01_weightedFalse_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.6847117794486216,
+  "macro_f1": 0.3271782507710688,
+  "balanced_accuracy": 0.3724364689436945
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsTrue_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": true,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 43,
+  "method": "adaptive",
+  "client_sizes": [
+    51,
+    2540,
+    2324,
+    158,
+    1339
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsTrue_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.6616541353383458,
+  "macro_f1": 0.4377092903141656,
+  "balanced_accuracy": 0.5099529320016806
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNTrue_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": true,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 43,
+  "method": "adaptive",
+  "client_sizes": [
+    51,
+    2540,
+    2324,
+    158,
+    1339
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNTrue_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.47719298245614034,
+  "macro_f1": 0.3739745148083858,
+  "balanced_accuracy": 0.45211606401530785
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s44_r30_size112_lr0.003_mu0.01_weightedFalse_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": false,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 44,
+  "method": "adaptive",
+  "client_sizes": [
+    444,
+    699,
+    4338,
+    382,
+    549
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s44_r30_size112_lr0.003_mu0.01_weightedFalse_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.6716791979949874,
+  "macro_f1": 0.41117403208484005,
+  "balanced_accuracy": 0.4692525472534979
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsTrue_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": true,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 44,
+  "method": "adaptive",
+  "client_sizes": [
+    444,
+    699,
+    4338,
+    382,
+    549
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsTrue_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.7233082706766917,
+  "macro_f1": 0.4975997980558319,
+  "balanced_accuracy": 0.5248612712564019
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNTrue_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": true,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 44,
+  "method": "adaptive",
+  "client_sizes": [
+    444,
+    699,
+    4338,
+    382,
+    549
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.1_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNTrue_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.6225563909774436,
+  "macro_f1": 0.36714587626200024,
+  "balanced_accuracy": 0.4278906351559339
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.5_k10_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 10,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 42,
+  "method": "adaptive",
+  "client_sizes": [
+    350,
+    387,
+    239,
+    989,
+    347,
+    861,
+    2054,
+    783,
+    239,
+    163
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.5_k10_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.6586466165413534,
+  "macro_f1": 0.4179600033238855,
+  "balanced_accuracy": 0.5100373423340538
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.5_k10_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 10,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 43,
+  "method": "adaptive",
+  "client_sizes": [
+    720,
+    362,
+    2863,
+    222,
+    662,
+    432,
+    224,
+    323,
+    415,
+    189
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.5_k10_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5463659147869674,
+  "macro_f1": 0.39549543951890975,
+  "balanced_accuracy": 0.504549027044629
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.5_k10_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 10,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 44,
+  "method": "adaptive",
+  "client_sizes": [
+    464,
+    214,
+    314,
+    1280,
+    249,
+    1939,
+    316,
+    246,
+    1077,
+    313
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\adaptive_a0.5_k10_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5969924812030075,
+  "macro_f1": 0.40735216902312416,
+  "balanced_accuracy": 0.5050713080461108
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s42_r30_size112_lr0.003_mu0.01_weightedFalse_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": false,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 42,
+  "method": "scaffold",
+  "client_sizes": [
+    124,
+    4283,
+    1114,
+    168,
+    723
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s42_r30_size112_lr0.003_mu0.01_weightedFalse_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.32531328320802005,
+  "macro_f1": 0.19389000978061974,
+  "balanced_accuracy": 0.23891433310067292
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsTrue_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": true,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 42,
+  "method": "scaffold",
+  "client_sizes": [
+    124,
+    4283,
+    1114,
+    168,
+    723
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsTrue_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5593984962406015,
+  "macro_f1": 0.38245383728464416,
+  "balanced_accuracy": 0.4960490998847365
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNTrue_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": true,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 42,
+  "method": "scaffold",
+  "client_sizes": [
+    124,
+    4283,
+    1114,
+    168,
+    723
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNTrue_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.3799498746867168,
+  "macro_f1": 0.28062783983112327,
+  "balanced_accuracy": 0.3940640484550672
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s43_r30_size112_lr0.003_mu0.01_weightedFalse_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": false,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 43,
+  "method": "scaffold",
+  "client_sizes": [
+    51,
+    2540,
+    2324,
+    158,
+    1339
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s43_r30_size112_lr0.003_mu0.01_weightedFalse_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.6947368421052632,
+  "macro_f1": 0.32968355393984516,
+  "balanced_accuracy": 0.3685801897011266
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsTrue_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": true,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 43,
+  "method": "scaffold",
+  "client_sizes": [
+    51,
+    2540,
+    2324,
+    158,
+    1339
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsTrue_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.6601503759398496,
+  "macro_f1": 0.43619207650546393,
+  "balanced_accuracy": 0.5070912527252588
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNTrue_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": true,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 43,
+  "method": "scaffold",
+  "client_sizes": [
+    51,
+    2540,
+    2324,
+    158,
+    1339
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNTrue_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.4807017543859649,
+  "macro_f1": 0.37712826126540416,
+  "balanced_accuracy": 0.45241093569545043
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s44_r30_size112_lr0.003_mu0.01_weightedFalse_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": false,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 44,
+  "method": "scaffold",
+  "client_sizes": [
+    444,
+    699,
+    4338,
+    382,
+    549
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s44_r30_size112_lr0.003_mu0.01_weightedFalse_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.681704260651629,
+  "macro_f1": 0.41267492367686953,
+  "balanced_accuracy": 0.46903341094459694
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsTrue_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": true,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 44,
+  "method": "scaffold",
+  "client_sizes": [
+    444,
+    699,
+    4338,
+    382,
+    549
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsTrue_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.7132832080200501,
+  "macro_f1": 0.48172568974038554,
+  "balanced_accuracy": 0.5183262313701583
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNTrue_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.1,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": true,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 44,
+  "method": "scaffold",
+  "client_sizes": [
+    444,
+    699,
+    4338,
+    382,
+    549
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.1_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNTrue_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.6220551378446115,
+  "macro_f1": 0.373007823338516,
+  "balanced_accuracy": 0.4370677996573558
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.5_k10_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 10,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 42,
+  "method": "scaffold",
+  "client_sizes": [
+    350,
+    387,
+    239,
+    989,
+    347,
+    861,
+    2054,
+    783,
+    239,
+    163
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.5_k10_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.6596491228070176,
+  "macro_f1": 0.41799192804059543,
+  "balanced_accuracy": 0.5097025814062907
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.5_k10_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 10,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 43,
+  "method": "scaffold",
+  "client_sizes": [
+    720,
+    362,
+    2863,
+    222,
+    662,
+    432,
+    224,
+    323,
+    415,
+    189
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.5_k10_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5458646616541354,
+  "macro_f1": 0.3928585852399215,
+  "balanced_accuracy": 0.5020235376712054
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.5_k10_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 10,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "scaffold",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": null,
+  "seed": 44,
+  "method": "scaffold",
+  "client_sizes": [
+    464,
+    214,
+    314,
+    1280,
+    249,
+    1939,
+    316,
+    246,
+    1077,
+    313
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\ham\scaffold_a0.5_k10_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5974937343358396,
+  "macro_f1": 0.40903700413606675,
+  "balanced_accuracy": 0.5059514205022562
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\privacy_demo\report.json
+{
+  "scope": "synthetic fixed-point aggregate recovery; theoretical continuous Gaussian budget only, no end-to-end DP or deployed cryptography",
+  "clients": 5,
+  "max_quantization_error": 1.2251648334737908e-06,
+  "joint_clip_norm": 1.0,
+  "replacement_sensitivity_continuous": 2.0,
+  "sigma_multiplier": 5.0,
+  "rounds": 30,
+  "delta": 1e-05,
+  "theoretical_epsilon_zcdp": 5.856521769756932,
+  "synthetic_noisy_output_norm": 37.75611526915932,
+  "conditions": "fixed client membership, full participation, all released model/control/direction data jointly clipped, trusted noise mechanism, no raw statistics or private validation leakage. Fixed-point sensitivity and finite-precision noise need separate analysis."
+}

@@ -1,0 +1,2102 @@
+[
+    {
+        "round": 1,
+        "clients": [
+            {
+                "round": 1,
+                "client_id": 1,
+                "num_samples": 416,
+                "num_steps": 13,
+                "train_loss": 0.06791485631122039,
+                "raw_model_delta_norm": 0.008253528258759779,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.01864910117768197,
+                "control_delta_norm": 6.348868003128303,
+                "layer_betas_used": {
+                    "bn1": 1.0,
+                    "conv1": 1.0,
+                    "fc": 1.0,
+                    "layer1": 1.0,
+                    "layer2": 1.0,
+                    "layer3": 1.0,
+                    "layer4": 1.0
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.01864910117768197,
+                    "cipher_norm": 3.3426843491263676,
+                    "mask_norm": 3.342632189561142,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 6.348868003128303,
+                    "cipher_norm": 7.176212443846051,
+                    "mask_norm": 3.343677607828182,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 1,
+                "client_id": 2,
+                "num_samples": 4383,
+                "num_steps": 137,
+                "train_loss": 0.19025673915636532,
+                "raw_model_delta_norm": 0.024021940150531627,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.029259900644424203,
+                "control_delta_norm": 1.7534263053307735,
+                "layer_betas_used": {
+                    "bn1": 1.0,
+                    "conv1": 1.0,
+                    "fc": 1.0,
+                    "layer1": 1.0,
+                    "layer2": 1.0,
+                    "layer3": 1.0,
+                    "layer4": 1.0
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.029259900644424203,
+                    "cipher_norm": 3.3436955047800097,
+                    "mask_norm": 3.3435648809299394,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 1.7534263053307735,
+                    "cipher_norm": 3.7754356512505587,
+                    "mask_norm": 3.3434789204524678,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 1,
+                "client_id": 3,
+                "num_samples": 428,
+                "num_steps": 14,
+                "train_loss": 0.14256944681439443,
+                "raw_model_delta_norm": 0.011717248193920062,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.020418739564892183,
+                "control_delta_norm": 8.369463320306926,
+                "layer_betas_used": {
+                    "bn1": 1.0,
+                    "conv1": 1.0,
+                    "fc": 1.0,
+                    "layer1": 1.0,
+                    "layer2": 1.0,
+                    "layer3": 1.0,
+                    "layer4": 1.0
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.020418739564892183,
+                    "cipher_norm": 3.343940198207725,
+                    "mask_norm": 3.3438776401553265,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 8.369463320306926,
+                    "cipher_norm": 9.012210966964147,
+                    "mask_norm": 3.3431245521704227,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 1,
+                "client_id": 4,
+                "num_samples": 488,
+                "num_steps": 16,
+                "train_loss": 0.0741162728136558,
+                "raw_model_delta_norm": 0.0066181240215407834,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.017980420984728664,
+                "control_delta_norm": 4.136327550049724,
+                "layer_betas_used": {
+                    "bn1": 1.0,
+                    "conv1": 1.0,
+                    "fc": 1.0,
+                    "layer1": 1.0,
+                    "layer2": 1.0,
+                    "layer3": 1.0,
+                    "layer4": 1.0
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.017980420984728664,
+                    "cipher_norm": 3.3435641817691435,
+                    "mask_norm": 3.343514605181828,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 4.136327550049724,
+                    "cipher_norm": 5.318891014334799,
+                    "mask_norm": 3.34388193905595,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 1,
+                "client_id": 5,
+                "num_samples": 288,
+                "num_steps": 9,
+                "train_loss": 0.06888152100145817,
+                "raw_model_delta_norm": 0.004765598450756192,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.01739198461582669,
+                "control_delta_norm": 5.295109484123681,
+                "layer_betas_used": {
+                    "bn1": 1.0,
+                    "conv1": 1.0,
+                    "fc": 1.0,
+                    "layer1": 1.0,
+                    "layer2": 1.0,
+                    "layer3": 1.0,
+                    "layer4": 1.0
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.01739198461582669,
+                    "cipher_norm": 3.3439082912046754,
+                    "mask_norm": 3.343862229500695,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 5.295109484123681,
+                    "cipher_norm": 6.2610460979411195,
+                    "mask_norm": 3.3441282979412925,
+                    "num_tensors": 62
+                }
+            }
+        ]
+    },
+    {
+        "round": 2,
+        "clients": [
+            {
+                "round": 2,
+                "client_id": 1,
+                "num_samples": 416,
+                "num_steps": 13,
+                "train_loss": 0.09425789218109387,
+                "raw_model_delta_norm": 0.006806899947337885,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.018045601903212322,
+                "control_delta_norm": 4.351184578591829,
+                "layer_betas_used": {
+                    "conv1": 0.8083902279682698,
+                    "bn1": 0.5385333414240333,
+                    "layer1": 1.4364368100015013,
+                    "layer2": 1.4713370595216722,
+                    "layer3": 1.191190255244285,
+                    "layer4": 0.9983637879926454,
+                    "fc": 0.5557485178475934
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.018045601903212322,
+                    "cipher_norm": 3.3426714949583864,
+                    "mask_norm": 3.342615264213577,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 4.351184578591829,
+                    "cipher_norm": 5.487330570275953,
+                    "mask_norm": 3.342782111055594,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 2,
+                "client_id": 2,
+                "num_samples": 4383,
+                "num_steps": 137,
+                "train_loss": 0.19344137110259743,
+                "raw_model_delta_norm": 0.032075414190280656,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.0361731129605739,
+                "control_delta_norm": 2.641859801925493,
+                "layer_betas_used": {
+                    "conv1": 0.8083902279682698,
+                    "bn1": 0.5385333414240333,
+                    "layer1": 1.4364368100015013,
+                    "layer2": 1.4713370595216722,
+                    "layer3": 1.191190255244285,
+                    "layer4": 0.9983637879926454,
+                    "fc": 0.5557485178475934
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.0361731129605739,
+                    "cipher_norm": 3.3430533375607587,
+                    "mask_norm": 3.3428553660324596,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 2.641859801925493,
+                    "cipher_norm": 4.2615745934211855,
+                    "mask_norm": 3.343914508781196,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 2,
+                "client_id": 3,
+                "num_samples": 428,
+                "num_steps": 14,
+                "train_loss": 0.22071902704573124,
+                "raw_model_delta_norm": 0.012621380979021362,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.020946196963387592,
+                "control_delta_norm": 8.412525637015362,
+                "layer_betas_used": {
+                    "conv1": 0.8083902279682698,
+                    "bn1": 0.5385333414240333,
+                    "layer1": 1.4364368100015013,
+                    "layer2": 1.4713370595216722,
+                    "layer3": 1.191190255244285,
+                    "layer4": 0.9983637879926454,
+                    "fc": 0.5557485178475934
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.020946196963387592,
+                    "cipher_norm": 3.3445765953697713,
+                    "mask_norm": 3.344514914284836,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 8.412525637015362,
+                    "cipher_norm": 9.05437147171263,
+                    "mask_norm": 3.3442303153733723,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 2,
+                "client_id": 4,
+                "num_samples": 488,
+                "num_steps": 16,
+                "train_loss": 0.0926861251841803,
+                "raw_model_delta_norm": 0.010233923878628664,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.019595602826879253,
+                "control_delta_norm": 4.983789025615129,
+                "layer_betas_used": {
+                    "conv1": 0.8083902279682698,
+                    "bn1": 0.5385333414240333,
+                    "layer1": 1.4364368100015013,
+                    "layer2": 1.4713370595216722,
+                    "layer3": 1.191190255244285,
+                    "layer4": 0.9983637879926454,
+                    "fc": 0.5557485178475934
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.019595602826879253,
+                    "cipher_norm": 3.343376461173284,
+                    "mask_norm": 3.3433231290737084,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 4.983789025615129,
+                    "cipher_norm": 6.001610362732476,
+                    "mask_norm": 3.3424044246287035,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 2,
+                "client_id": 5,
+                "num_samples": 288,
+                "num_steps": 9,
+                "train_loss": 0.10075263637635443,
+                "raw_model_delta_norm": 0.005438687042891557,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.017583337212682886,
+                "control_delta_norm": 4.934455268787587,
+                "layer_betas_used": {
+                    "conv1": 0.8083902279682698,
+                    "bn1": 0.5385333414240333,
+                    "layer1": 1.4364368100015013,
+                    "layer2": 1.4713370595216722,
+                    "layer3": 1.191190255244285,
+                    "layer4": 0.9983637879926454,
+                    "fc": 0.5557485178475934
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.017583337212682886,
+                    "cipher_norm": 3.3434989193914837,
+                    "mask_norm": 3.343461359905227,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 4.934455268787587,
+                    "cipher_norm": 5.961662023428086,
+                    "mask_norm": 3.3432035554793034,
+                    "num_tensors": 62
+                }
+            }
+        ]
+    },
+    {
+        "round": 3,
+        "clients": [
+            {
+                "round": 3,
+                "client_id": 1,
+                "num_samples": 416,
+                "num_steps": 13,
+                "train_loss": 0.1267342553115808,
+                "raw_model_delta_norm": 0.008949558523604484,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.018966597567541675,
+                "control_delta_norm": 5.625239958745232,
+                "layer_betas_used": {
+                    "conv1": 0.728970790645716,
+                    "bn1": 0.563847455001856,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.9582854531538838,
+                    "layer4": 0.7179448017462011,
+                    "fc": 0.5207393920988004
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.018966597567541675,
+                    "cipher_norm": 3.3433823911937783,
+                    "mask_norm": 3.343329114013477,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 5.625239958745232,
+                    "cipher_norm": 6.543233212999569,
+                    "mask_norm": 3.3423693710775657,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 3,
+                "client_id": 2,
+                "num_samples": 4383,
+                "num_steps": 137,
+                "train_loss": 0.23164563972486799,
+                "raw_model_delta_norm": 0.04440603836651535,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.04744709975940602,
+                "control_delta_norm": 3.8962986879220165,
+                "layer_betas_used": {
+                    "conv1": 0.728970790645716,
+                    "bn1": 0.563847455001856,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.9582854531538838,
+                    "layer4": 0.7179448017462011,
+                    "fc": 0.5207393920988004
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.04744709975940602,
+                    "cipher_norm": 3.343727564445985,
+                    "mask_norm": 3.3433848245490037,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 3.8962986879220165,
+                    "cipher_norm": 5.1346547686976285,
+                    "mask_norm": 3.344064331702206,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 3,
+                "client_id": 3,
+                "num_samples": 428,
+                "num_steps": 14,
+                "train_loss": 0.21050269738118224,
+                "raw_model_delta_norm": 0.01137878223804471,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.02021932404097605,
+                "control_delta_norm": 9.47762766141778,
+                "layer_betas_used": {
+                    "conv1": 0.728970790645716,
+                    "bn1": 0.563847455001856,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.9582854531538838,
+                    "layer4": 0.7179448017462011,
+                    "fc": 0.5207393920988004
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.02021932404097605,
+                    "cipher_norm": 3.343124491080459,
+                    "mask_norm": 3.3430597771392168,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 9.47762766141778,
+                    "cipher_norm": 10.050284674327187,
+                    "mask_norm": 3.3442172698851715,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 3,
+                "client_id": 4,
+                "num_samples": 488,
+                "num_steps": 16,
+                "train_loss": 0.0896135621673626,
+                "raw_model_delta_norm": 0.00809603812672187,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.018578595669799088,
+                "control_delta_norm": 5.06192918697198,
+                "layer_betas_used": {
+                    "conv1": 0.728970790645716,
+                    "bn1": 0.563847455001856,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.9582854531538838,
+                    "layer4": 0.7179448017462011,
+                    "fc": 0.5207393920988004
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.018578595669799088,
+                    "cipher_norm": 3.3438773833397963,
+                    "mask_norm": 3.3438156305863425,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 5.06192918697198,
+                    "cipher_norm": 6.067067726182095,
+                    "mask_norm": 3.3446895600276934,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 3,
+                "client_id": 5,
+                "num_samples": 288,
+                "num_steps": 9,
+                "train_loss": 0.11186366962889831,
+                "raw_model_delta_norm": 0.005751310628379146,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.0176793263001809,
+                "control_delta_norm": 6.138617289078039,
+                "layer_betas_used": {
+                    "conv1": 0.728970790645716,
+                    "bn1": 0.563847455001856,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.9582854531538838,
+                    "layer4": 0.7179448017462011,
+                    "fc": 0.5207393920988004
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.0176793263001809,
+                    "cipher_norm": 3.344401255970346,
+                    "mask_norm": 3.3443631918015777,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 6.138617289078039,
+                    "cipher_norm": 6.990170679161265,
+                    "mask_norm": 3.3442042326492007,
+                    "num_tensors": 62
+                }
+            }
+        ]
+    },
+    {
+        "round": 4,
+        "clients": [
+            {
+                "round": 4,
+                "client_id": 1,
+                "num_samples": 416,
+                "num_steps": 13,
+                "train_loss": 0.06058905904109661,
+                "raw_model_delta_norm": 0.007229421915598418,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.018218300855118507,
+                "control_delta_norm": 7.501439398825094,
+                "layer_betas_used": {
+                    "conv1": 0.9769220480543066,
+                    "bn1": 0.5749070133164711,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.7725028224304857,
+                    "layer4": 0.6539505443395068,
+                    "fc": 0.5206762612086455
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.018218300855118507,
+                    "cipher_norm": 3.342903792350382,
+                    "mask_norm": 3.342858977214835,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 7.501439398825094,
+                    "cipher_norm": 8.213444838328828,
+                    "mask_norm": 3.3440399220852903,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 4,
+                "client_id": 2,
+                "num_samples": 4383,
+                "num_steps": 137,
+                "train_loss": 0.2520340972061764,
+                "raw_model_delta_norm": 0.040802788152965334,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.04410139790645401,
+                "control_delta_norm": 3.549825694141283,
+                "layer_betas_used": {
+                    "conv1": 0.9769220480543066,
+                    "bn1": 0.5749070133164711,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.7725028224304857,
+                    "layer4": 0.6539505443395068,
+                    "fc": 0.5206762612086455
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.04410139790645401,
+                    "cipher_norm": 3.344075149985553,
+                    "mask_norm": 3.3437778074363416,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 3.549825694141283,
+                    "cipher_norm": 4.877884273620744,
+                    "mask_norm": 3.3448955251045014,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 4,
+                "client_id": 3,
+                "num_samples": 428,
+                "num_steps": 14,
+                "train_loss": 0.15478109735473294,
+                "raw_model_delta_norm": 0.011263661445975732,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.020158971106357865,
+                "control_delta_norm": 8.918154666205357,
+                "layer_betas_used": {
+                    "conv1": 0.9769220480543066,
+                    "bn1": 0.5749070133164711,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.7725028224304857,
+                    "layer4": 0.6539505443395068,
+                    "fc": 0.5206762612086455
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.020158971106357865,
+                    "cipher_norm": 3.3438842615284607,
+                    "mask_norm": 3.343833363545204,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 8.918154666205357,
+                    "cipher_norm": 9.52506255998101,
+                    "mask_norm": 3.3422888091686875,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 4,
+                "client_id": 4,
+                "num_samples": 488,
+                "num_steps": 16,
+                "train_loss": 0.12186902932456282,
+                "raw_model_delta_norm": 0.008713695610132315,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.018852627957027208,
+                "control_delta_norm": 5.438658330055452,
+                "layer_betas_used": {
+                    "conv1": 0.9769220480543066,
+                    "bn1": 0.5749070133164711,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.7725028224304857,
+                    "layer4": 0.6539505443395068,
+                    "fc": 0.5206762612086455
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.018852627957027208,
+                    "cipher_norm": 3.3448426230189967,
+                    "mask_norm": 3.3447920211479034,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 5.438658330055452,
+                    "cipher_norm": 6.384167246466411,
+                    "mask_norm": 3.342429955919485,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 4,
+                "client_id": 5,
+                "num_samples": 288,
+                "num_steps": 9,
+                "train_loss": 0.08640904310676786,
+                "raw_model_delta_norm": 0.004330851986259776,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.017267402402623463,
+                "control_delta_norm": 6.37101742757549,
+                "layer_betas_used": {
+                    "conv1": 0.9769220480543066,
+                    "bn1": 0.5749070133164711,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.7725028224304857,
+                    "layer4": 0.6539505443395068,
+                    "fc": 0.5206762612086455
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.017267402402623463,
+                    "cipher_norm": 3.3434044031998686,
+                    "mask_norm": 3.343366519236911,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 6.37101742757549,
+                    "cipher_norm": 7.196401542022128,
+                    "mask_norm": 3.343800745988981,
+                    "num_tensors": 62
+                }
+            }
+        ]
+    },
+    {
+        "round": 5,
+        "clients": [
+            {
+                "round": 5,
+                "client_id": 1,
+                "num_samples": 416,
+                "num_steps": 13,
+                "train_loss": 0.08016582599912699,
+                "raw_model_delta_norm": 0.005508805841464991,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.017595040401696013,
+                "control_delta_norm": 4.1741807603777845,
+                "layer_betas_used": {
+                    "conv1": 1.089011983675225,
+                    "bn1": 0.5584258991304838,
+                    "layer1": 1.4952560021954244,
+                    "layer2": 1.5,
+                    "layer3": 0.94219464936184,
+                    "layer4": 0.7826553775863914,
+                    "fc": 0.5325945065611161
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.017595040401696013,
+                    "cipher_norm": 3.3439068030247876,
+                    "mask_norm": 3.3438565113645367,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 4.1741807603777845,
+                    "cipher_norm": 5.347876846875902,
+                    "mask_norm": 3.3432490317378063,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 5,
+                "client_id": 2,
+                "num_samples": 4383,
+                "num_steps": 137,
+                "train_loss": 0.2507783595405429,
+                "raw_model_delta_norm": 0.04681344176396514,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.04970379744139549,
+                "control_delta_norm": 3.3916325446042324,
+                "layer_betas_used": {
+                    "conv1": 1.089011983675225,
+                    "bn1": 0.5584258991304838,
+                    "layer1": 1.4952560021954244,
+                    "layer2": 1.5,
+                    "layer3": 0.94219464936184,
+                    "layer4": 0.7826553775863914,
+                    "fc": 0.5325945065611161
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.04970379744139549,
+                    "cipher_norm": 3.3442679629365832,
+                    "mask_norm": 3.3438906563650233,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 3.3916325446042324,
+                    "cipher_norm": 4.761726448668317,
+                    "mask_norm": 3.3428467072798855,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 5,
+                "client_id": 3,
+                "num_samples": 428,
+                "num_steps": 14,
+                "train_loss": 0.22946841166589724,
+                "raw_model_delta_norm": 0.00939615850772814,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.019174115938946884,
+                "control_delta_norm": 7.229790210002786,
+                "layer_betas_used": {
+                    "conv1": 1.089011983675225,
+                    "bn1": 0.5584258991304838,
+                    "layer1": 1.4952560021954244,
+                    "layer2": 1.5,
+                    "layer3": 0.94219464936184,
+                    "layer4": 0.7826553775863914,
+                    "fc": 0.5325945065611161
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.019174115938946884,
+                    "cipher_norm": 3.343724272125369,
+                    "mask_norm": 3.3436611114705985,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 7.229790210002786,
+                    "cipher_norm": 7.9637808482943075,
+                    "mask_norm": 3.344002706479145,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 5,
+                "client_id": 4,
+                "num_samples": 488,
+                "num_steps": 16,
+                "train_loss": 0.08396189097986846,
+                "raw_model_delta_norm": 0.0077930726142882495,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.018447846222958714,
+                "control_delta_norm": 5.3048352048120835,
+                "layer_betas_used": {
+                    "conv1": 1.089011983675225,
+                    "bn1": 0.5584258991304838,
+                    "layer1": 1.4952560021954244,
+                    "layer2": 1.5,
+                    "layer3": 0.94219464936184,
+                    "layer4": 0.7826553775863914,
+                    "fc": 0.5325945065611161
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.018447846222958714,
+                    "cipher_norm": 3.3430739320149856,
+                    "mask_norm": 3.343020767309258,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 5.3048352048120835,
+                    "cipher_norm": 6.270102325585147,
+                    "mask_norm": 3.34303098670296,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 5,
+                "client_id": 5,
+                "num_samples": 288,
+                "num_steps": 9,
+                "train_loss": 0.07287663231707281,
+                "raw_model_delta_norm": 0.004790704790742135,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.017388021765014174,
+                "control_delta_norm": 4.8474480682577585,
+                "layer_betas_used": {
+                    "conv1": 1.089011983675225,
+                    "bn1": 0.5584258991304838,
+                    "layer1": 1.4952560021954244,
+                    "layer2": 1.5,
+                    "layer3": 0.94219464936184,
+                    "layer4": 0.7826553775863914,
+                    "fc": 0.5325945065611161
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.017388021765014174,
+                    "cipher_norm": 3.34333589756734,
+                    "mask_norm": 3.343292507093501,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 4.8474480682577585,
+                    "cipher_norm": 5.88876392454753,
+                    "mask_norm": 3.3433178021417405,
+                    "num_tensors": 62
+                }
+            }
+        ]
+    },
+    {
+        "round": 6,
+        "clients": [
+            {
+                "round": 6,
+                "client_id": 1,
+                "num_samples": 416,
+                "num_steps": 13,
+                "train_loss": 0.0834183062498386,
+                "raw_model_delta_norm": 0.0063476676365486285,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.01788450739060554,
+                "control_delta_norm": 5.191686193518044,
+                "layer_betas_used": {
+                    "conv1": 1.2623446206217994,
+                    "bn1": 0.532625684102235,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.7659228695579214,
+                    "layer4": 0.6471861063323149,
+                    "fc": 0.5167670127505007
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.01788450739060554,
+                    "cipher_norm": 3.3445778171571434,
+                    "mask_norm": 3.3445386196717095,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 5.191686193518044,
+                    "cipher_norm": 6.174807044705119,
+                    "mask_norm": 3.3444143605436905,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 6,
+                "client_id": 2,
+                "num_samples": 4383,
+                "num_steps": 137,
+                "train_loss": 0.2432272312897078,
+                "raw_model_delta_norm": 0.06118925718401562,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 0.8171369011527124,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.052719630589186446,
+                "control_delta_norm": 4.280375690488613,
+                "layer_betas_used": {
+                    "conv1": 1.2623446206217994,
+                    "bn1": 0.532625684102235,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.7659228695579214,
+                    "layer4": 0.6471861063323149,
+                    "fc": 0.5167670127505007
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.052719630589186446,
+                    "cipher_norm": 3.3443336548233806,
+                    "mask_norm": 3.343936892103468,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 4.280375690488613,
+                    "cipher_norm": 5.431530957785719,
+                    "mask_norm": 3.342641294839996,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 6,
+                "client_id": 3,
+                "num_samples": 428,
+                "num_steps": 14,
+                "train_loss": 0.13376169073804517,
+                "raw_model_delta_norm": 0.012036781761544402,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.02059383818161294,
+                "control_delta_norm": 8.98244286012746,
+                "layer_betas_used": {
+                    "conv1": 1.2623446206217994,
+                    "bn1": 0.532625684102235,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.7659228695579214,
+                    "layer4": 0.6471861063323149,
+                    "fc": 0.5167670127505007
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.02059383818161294,
+                    "cipher_norm": 3.3435073048092887,
+                    "mask_norm": 3.343444146402999,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 8.98244286012746,
+                    "cipher_norm": 9.585754962711096,
+                    "mask_norm": 3.3446578775935225,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 6,
+                "client_id": 4,
+                "num_samples": 488,
+                "num_steps": 16,
+                "train_loss": 0.11960133458258676,
+                "raw_model_delta_norm": 0.008668257947491279,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.018836702358177273,
+                "control_delta_norm": 5.301519947482456,
+                "layer_betas_used": {
+                    "conv1": 1.2623446206217994,
+                    "bn1": 0.532625684102235,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.7659228695579214,
+                    "layer4": 0.6471861063323149,
+                    "fc": 0.5167670127505007
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.018836702358177273,
+                    "cipher_norm": 3.343881418775158,
+                    "mask_norm": 3.3438312024245027,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 5.301519947482456,
+                    "cipher_norm": 6.267868398108349,
+                    "mask_norm": 3.3430602583961733,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 6,
+                "client_id": 5,
+                "num_samples": 288,
+                "num_steps": 9,
+                "train_loss": 0.10399313664270772,
+                "raw_model_delta_norm": 0.005589849518613189,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.017626731804445513,
+                "control_delta_norm": 6.243298931019089,
+                "layer_betas_used": {
+                    "conv1": 1.2623446206217994,
+                    "bn1": 0.532625684102235,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.7659228695579214,
+                    "layer4": 0.6471861063323149,
+                    "fc": 0.5167670127505007
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.017626731804445513,
+                    "cipher_norm": 3.3449072906552386,
+                    "mask_norm": 3.3448657361896874,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 6.243298931019089,
+                    "cipher_norm": 7.082836515620684,
+                    "mask_norm": 3.3444919614697066,
+                    "num_tensors": 62
+                }
+            }
+        ]
+    },
+    {
+        "round": 7,
+        "clients": [
+            {
+                "round": 7,
+                "client_id": 1,
+                "num_samples": 416,
+                "num_steps": 13,
+                "train_loss": 0.10977194716150944,
+                "raw_model_delta_norm": 0.005946876016943318,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.01773946509434959,
+                "control_delta_norm": 5.247983920645481,
+                "layer_betas_used": {
+                    "conv1": 1.5,
+                    "bn1": 0.5888580383820277,
+                    "layer1": 1.4551840424716205,
+                    "layer2": 1.475362678164582,
+                    "layer3": 0.6245964996743322,
+                    "layer4": 0.556007604861076,
+                    "fc": 0.5058463648126961
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.01773946509434959,
+                    "cipher_norm": 3.3442022429508844,
+                    "mask_norm": 3.3441497827026994,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 5.247983920645481,
+                    "cipher_norm": 6.2243421490067306,
+                    "mask_norm": 3.3442009192189177,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 7,
+                "client_id": 2,
+                "num_samples": 4383,
+                "num_steps": 137,
+                "train_loss": 0.2323326460240286,
+                "raw_model_delta_norm": 0.0509772730666034,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 0.980829239996667,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.05272012299661735,
+                "control_delta_norm": 2.8292584972224746,
+                "layer_betas_used": {
+                    "conv1": 1.5,
+                    "bn1": 0.5888580383820277,
+                    "layer1": 1.4551840424716205,
+                    "layer2": 1.475362678164582,
+                    "layer3": 0.6245964996743322,
+                    "layer4": 0.556007604861076,
+                    "fc": 0.5058463648126961
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.05272012299661735,
+                    "cipher_norm": 3.3447638372952277,
+                    "mask_norm": 3.3443724395659506,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 2.8292584972224746,
+                    "cipher_norm": 4.3788311301096945,
+                    "mask_norm": 3.342981183499956,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 7,
+                "client_id": 3,
+                "num_samples": 428,
+                "num_steps": 14,
+                "train_loss": 0.16811161265473498,
+                "raw_model_delta_norm": 0.008912834045523494,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.018944965125204462,
+                "control_delta_norm": 7.371232088560721,
+                "layer_betas_used": {
+                    "conv1": 1.5,
+                    "bn1": 0.5888580383820277,
+                    "layer1": 1.4551840424716205,
+                    "layer2": 1.475362678164582,
+                    "layer3": 0.6245964996743322,
+                    "layer4": 0.556007604861076,
+                    "fc": 0.5058463648126961
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.018944965125204462,
+                    "cipher_norm": 3.343863288687598,
+                    "mask_norm": 3.3438219194501313,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 7.371232088560721,
+                    "cipher_norm": 8.096359465224367,
+                    "mask_norm": 3.346053838355566,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 7,
+                "client_id": 4,
+                "num_samples": 488,
+                "num_steps": 16,
+                "train_loss": 0.13046578733158892,
+                "raw_model_delta_norm": 0.011545864276823962,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.020316731025280744,
+                "control_delta_norm": 6.655711607586469,
+                "layer_betas_used": {
+                    "conv1": 1.5,
+                    "bn1": 0.5888580383820277,
+                    "layer1": 1.4551840424716205,
+                    "layer2": 1.475362678164582,
+                    "layer3": 0.6245964996743322,
+                    "layer4": 0.556007604861076,
+                    "fc": 0.5058463648126961
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.020316731025280744,
+                    "cipher_norm": 3.344669629140918,
+                    "mask_norm": 3.344615059291415,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 6.655711607586469,
+                    "cipher_norm": 7.446257931839641,
+                    "mask_norm": 3.34235214802591,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 7,
+                "client_id": 5,
+                "num_samples": 288,
+                "num_steps": 9,
+                "train_loss": 0.1569405539582173,
+                "raw_model_delta_norm": 0.005990498535588056,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.017762216190269197,
+                "control_delta_norm": 7.284131184028363,
+                "layer_betas_used": {
+                    "conv1": 1.5,
+                    "bn1": 0.5888580383820277,
+                    "layer1": 1.4551840424716205,
+                    "layer2": 1.475362678164582,
+                    "layer3": 0.6245964996743322,
+                    "layer4": 0.556007604861076,
+                    "fc": 0.5058463648126961
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.017762216190269197,
+                    "cipher_norm": 3.343841872396097,
+                    "mask_norm": 3.3438058986794745,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 7.284131184028363,
+                    "cipher_norm": 8.015708721114247,
+                    "mask_norm": 3.3438409860956106,
+                    "num_tensors": 62
+                }
+            }
+        ]
+    },
+    {
+        "round": 8,
+        "clients": [
+            {
+                "round": 8,
+                "client_id": 1,
+                "num_samples": 416,
+                "num_steps": 13,
+                "train_loss": 0.09475438891408536,
+                "raw_model_delta_norm": 0.008739519376576244,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.0188598872811222,
+                "control_delta_norm": 6.375015018339065,
+                "layer_betas_used": {
+                    "conv1": 1.0537963283184624,
+                    "bn1": 0.6800739629419545,
+                    "layer1": 1.3825686670534831,
+                    "layer2": 1.5,
+                    "layer3": 0.7241872905070555,
+                    "layer4": 0.6216747884068375,
+                    "fc": 0.5122305126407729
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.0188598872811222,
+                    "cipher_norm": 3.3441642066663624,
+                    "mask_norm": 3.3441139038447725,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 6.375015018339065,
+                    "cipher_norm": 7.1987061664877645,
+                    "mask_norm": 3.3442170773030644,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 8,
+                "client_id": 2,
+                "num_samples": 4383,
+                "num_steps": 137,
+                "train_loss": 0.22103958373101856,
+                "raw_model_delta_norm": 0.04350557148081986,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.046603125406389154,
+                "control_delta_norm": 2.7290063739039403,
+                "layer_betas_used": {
+                    "conv1": 1.0537963283184624,
+                    "bn1": 0.6800739629419545,
+                    "layer1": 1.3825686670534831,
+                    "layer2": 1.5,
+                    "layer3": 0.7241872905070555,
+                    "layer4": 0.6216747884068375,
+                    "fc": 0.5122305126407729
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.046603125406389154,
+                    "cipher_norm": 3.344006277343516,
+                    "mask_norm": 3.3436837957517045,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 2.7290063739039403,
+                    "cipher_norm": 4.317204599020732,
+                    "mask_norm": 3.343574109055944,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 8,
+                "client_id": 3,
+                "num_samples": 428,
+                "num_steps": 14,
+                "train_loss": 0.16670974434536195,
+                "raw_model_delta_norm": 0.009882820376942054,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.019412849423338152,
+                "control_delta_norm": 6.854359865620993,
+                "layer_betas_used": {
+                    "conv1": 1.0537963283184624,
+                    "bn1": 0.6800739629419545,
+                    "layer1": 1.3825686670534831,
+                    "layer2": 1.5,
+                    "layer3": 0.7241872905070555,
+                    "layer4": 0.6216747884068375,
+                    "fc": 0.5122305126407729
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.019412849423338152,
+                    "cipher_norm": 3.3441767556795856,
+                    "mask_norm": 3.3441249166791125,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 6.854359865620993,
+                    "cipher_norm": 7.627739951141007,
+                    "mask_norm": 3.3457279681379246,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 8,
+                "client_id": 4,
+                "num_samples": 488,
+                "num_steps": 16,
+                "train_loss": 0.05453281278615115,
+                "raw_model_delta_norm": 0.011440373595014508,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.020256699956041006,
+                "control_delta_norm": 7.400214327154797,
+                "layer_betas_used": {
+                    "conv1": 1.0537963283184624,
+                    "bn1": 0.6800739629419545,
+                    "layer1": 1.3825686670534831,
+                    "layer2": 1.5,
+                    "layer3": 0.7241872905070555,
+                    "layer4": 0.6216747884068375,
+                    "fc": 0.5122305126407729
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.020256699956041006,
+                    "cipher_norm": 3.3450347851866744,
+                    "mask_norm": 3.344978586289492,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 7.400214327154797,
+                    "cipher_norm": 8.121288689148658,
+                    "mask_norm": 3.3440786735325827,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 8,
+                "client_id": 5,
+                "num_samples": 288,
+                "num_steps": 9,
+                "train_loss": 0.12266352358791563,
+                "raw_model_delta_norm": 0.006490192063621235,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.01793942395112751,
+                "control_delta_norm": 7.468032925746143,
+                "layer_betas_used": {
+                    "conv1": 1.0537963283184624,
+                    "bn1": 0.6800739629419545,
+                    "layer1": 1.3825686670534831,
+                    "layer2": 1.5,
+                    "layer3": 0.7241872905070555,
+                    "layer4": 0.6216747884068375,
+                    "fc": 0.5122305126407729
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.01793942395112751,
+                    "cipher_norm": 3.34170169275837,
+                    "mask_norm": 3.3416575506417545,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 7.468032925746143,
+                    "cipher_norm": 8.182569968860626,
+                    "mask_norm": 3.343595588420575,
+                    "num_tensors": 62
+                }
+            }
+        ]
+    },
+    {
+        "round": 9,
+        "clients": [
+            {
+                "round": 9,
+                "client_id": 1,
+                "num_samples": 416,
+                "num_steps": 13,
+                "train_loss": 0.10509707363179097,
+                "raw_model_delta_norm": 0.006300819978207566,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.017869770142752893,
+                "control_delta_norm": 5.278132858009157,
+                "layer_betas_used": {
+                    "conv1": 0.9053669212709987,
+                    "bn1": 0.5914955009081634,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.9752633829583248,
+                    "layer4": 0.7399311976603902,
+                    "fc": 0.5180286156140708
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.017869770142752893,
+                    "cipher_norm": 3.343435758082137,
+                    "mask_norm": 3.343379604113114,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 5.278132858009157,
+                    "cipher_norm": 6.249596613576782,
+                    "mask_norm": 3.344115075248258,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 9,
+                "client_id": 2,
+                "num_samples": 4383,
+                "num_steps": 137,
+                "train_loss": 0.23548955625522744,
+                "raw_model_delta_norm": 0.08185239867030125,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 0.6108556476247872,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.052720759272937776,
+                "control_delta_norm": 4.051170463006099,
+                "layer_betas_used": {
+                    "conv1": 0.9053669212709987,
+                    "bn1": 0.5914955009081634,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.9752633829583248,
+                    "layer4": 0.7399311976603902,
+                    "fc": 0.5180286156140708
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.052720759272937776,
+                    "cipher_norm": 3.344042672645783,
+                    "mask_norm": 3.3436274168249733,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 4.051170463006099,
+                    "cipher_norm": 5.251317299750074,
+                    "mask_norm": 3.3420504443498835,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 9,
+                "client_id": 3,
+                "num_samples": 428,
+                "num_steps": 14,
+                "train_loss": 0.20609367325484196,
+                "raw_model_delta_norm": 0.01041493534964663,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.01969465580017313,
+                "control_delta_norm": 7.602127625749102,
+                "layer_betas_used": {
+                    "conv1": 0.9053669212709987,
+                    "bn1": 0.5914955009081634,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.9752633829583248,
+                    "layer4": 0.7399311976603902,
+                    "fc": 0.5180286156140708
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.01969465580017313,
+                    "cipher_norm": 3.343985221818551,
+                    "mask_norm": 3.343928598757663,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 7.602127625749102,
+                    "cipher_norm": 8.304533338607758,
+                    "mask_norm": 3.3437116284686286,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 9,
+                "client_id": 4,
+                "num_samples": 488,
+                "num_steps": 16,
+                "train_loss": 0.10252881440959993,
+                "raw_model_delta_norm": 0.009026881809211164,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.01900372679904548,
+                "control_delta_norm": 5.235777744601869,
+                "layer_betas_used": {
+                    "conv1": 0.9053669212709987,
+                    "bn1": 0.5914955009081634,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.9752633829583248,
+                    "layer4": 0.7399311976603902,
+                    "fc": 0.5180286156140708
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.01900372679904548,
+                    "cipher_norm": 3.342905904412541,
+                    "mask_norm": 3.342849069643226,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 5.235777744601869,
+                    "cipher_norm": 6.213875664935307,
+                    "mask_norm": 3.343980732038927,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 9,
+                "client_id": 5,
+                "num_samples": 288,
+                "num_steps": 9,
+                "train_loss": 0.10519038554694918,
+                "raw_model_delta_norm": 0.006091838893186763,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.017789547766500047,
+                "control_delta_norm": 7.651220214906659,
+                "layer_betas_used": {
+                    "conv1": 0.9053669212709987,
+                    "bn1": 0.5914955009081634,
+                    "layer1": 1.5,
+                    "layer2": 1.5,
+                    "layer3": 0.9752633829583248,
+                    "layer4": 0.7399311976603902,
+                    "fc": 0.5180286156140708
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.017789547766500047,
+                    "cipher_norm": 3.3447447177677456,
+                    "mask_norm": 3.344690791383317,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 7.651220214906659,
+                    "cipher_norm": 8.3501158483208,
+                    "mask_norm": 3.3441618596209692,
+                    "num_tensors": 62
+                }
+            }
+        ]
+    },
+    {
+        "round": 10,
+        "clients": [
+            {
+                "round": 10,
+                "client_id": 1,
+                "num_samples": 416,
+                "num_steps": 13,
+                "train_loss": 0.070376499914206,
+                "raw_model_delta_norm": 0.005928556159402931,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.017743098321112996,
+                "control_delta_norm": 5.524247932585512,
+                "layer_betas_used": {
+                    "conv1": 1.4591576175322305,
+                    "bn1": 0.5761456230691636,
+                    "layer1": 1.5,
+                    "layer2": 1.1046666347217236,
+                    "layer3": 0.7920459755403426,
+                    "layer4": 0.5943567312904645,
+                    "fc": 0.5042521293055446
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.017743098321112996,
+                    "cipher_norm": 3.3437904079659737,
+                    "mask_norm": 3.3437456594550365,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 5.524247932585512,
+                    "cipher_norm": 6.455568546330725,
+                    "mask_norm": 3.3432562970791877,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 10,
+                "client_id": 2,
+                "num_samples": 4383,
+                "num_steps": 137,
+                "train_loss": 0.22962634055657444,
+                "raw_model_delta_norm": 0.06476790800498403,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 0.771987262509396,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.05271365117862591,
+                "control_delta_norm": 3.9209096871936753,
+                "layer_betas_used": {
+                    "conv1": 1.4591576175322305,
+                    "bn1": 0.5761456230691636,
+                    "layer1": 1.5,
+                    "layer2": 1.1046666347217236,
+                    "layer3": 0.7920459755403426,
+                    "layer4": 0.5943567312904645,
+                    "fc": 0.5042521293055446
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.05271365117862591,
+                    "cipher_norm": 3.3447864018033173,
+                    "mask_norm": 3.3443494523713215,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 3.9209096871936753,
+                    "cipher_norm": 5.152210322451727,
+                    "mask_norm": 3.3431566724292052,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 10,
+                "client_id": 3,
+                "num_samples": 428,
+                "num_steps": 14,
+                "train_loss": 0.12342127140994384,
+                "raw_model_delta_norm": 0.008915416772127661,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.01894674315772338,
+                "control_delta_norm": 6.45582682259215,
+                "layer_betas_used": {
+                    "conv1": 1.4591576175322305,
+                    "bn1": 0.5761456230691636,
+                    "layer1": 1.5,
+                    "layer2": 1.1046666347217236,
+                    "layer3": 0.7920459755403426,
+                    "layer4": 0.5943567312904645,
+                    "fc": 0.5042521293055446
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.01894674315772338,
+                    "cipher_norm": 3.3435875032521394,
+                    "mask_norm": 3.3435303124955897,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 6.45582682259215,
+                    "cipher_norm": 7.269960175424186,
+                    "mask_norm": 3.3439715324474797,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 10,
+                "client_id": 4,
+                "num_samples": 488,
+                "num_steps": 16,
+                "train_loss": 0.12527397087179734,
+                "raw_model_delta_norm": 0.012070465610732713,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.020617963961131167,
+                "control_delta_norm": 7.432539303670835,
+                "layer_betas_used": {
+                    "conv1": 1.4591576175322305,
+                    "bn1": 0.5761456230691636,
+                    "layer1": 1.5,
+                    "layer2": 1.1046666347217236,
+                    "layer3": 0.7920459755403426,
+                    "layer4": 0.5943567312904645,
+                    "fc": 0.5042521293055446
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.020617963961131167,
+                    "cipher_norm": 3.3426502843129264,
+                    "mask_norm": 3.342585355843061,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 7.432539303670835,
+                    "cipher_norm": 8.149770895519788,
+                    "mask_norm": 3.3440825061045394,
+                    "num_tensors": 62
+                }
+            },
+            {
+                "round": 10,
+                "client_id": 5,
+                "num_samples": 288,
+                "num_steps": 9,
+                "train_loss": 0.09156133317285114,
+                "raw_model_delta_norm": 0.006025059984757671,
+                "dp_clip_norm": 0.05,
+                "dp_clip_coef": 1.0,
+                "dp_noise_multiplier": 0.0001,
+                "dp_noise_std": 5e-06,
+                "noised_model_delta_norm": 0.01776805180004944,
+                "control_delta_norm": 6.920654641431424,
+                "layer_betas_used": {
+                    "conv1": 1.4591576175322305,
+                    "bn1": 0.5761456230691636,
+                    "layer1": 1.5,
+                    "layer2": 1.1046666347217236,
+                    "layer3": 0.7920459755403426,
+                    "layer4": 0.5943567312904645,
+                    "fc": 0.5042521293055446
+                },
+                "model_encryption": {
+                    "payload_name": "dp_noisy_model_delta",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 0.01776805180004944,
+                    "cipher_norm": 3.343769616207407,
+                    "mask_norm": 3.3437205633406886,
+                    "num_tensors": 62
+                },
+                "control_encryption": {
+                    "payload_name": "control_delta_no_noise",
+                    "encrypted": true,
+                    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+                    "plain_norm": 6.920654641431424,
+                    "cipher_norm": 7.686668037865707,
+                    "mask_norm": 3.343650997181979,
+                    "num_tensors": 62
+                }
+            }
+        ]
+    }
+]

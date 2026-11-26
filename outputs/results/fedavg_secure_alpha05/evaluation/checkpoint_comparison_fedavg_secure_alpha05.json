@@ -1,0 +1,86 @@
+{
+  "best": {
+    "checkpoint_path": "E:\\Thesis\\skin_fl_q1_v2\\outputs\\checkpoints\\fedavg_secure_alpha05\\best_fedavg_secure_alpha05.pth",
+    "metrics": {
+      "accuracy": 0.7736149860502192,
+      "balanced_accuracy": 0.5859954122334291,
+      "macro_f1": 0.622445361199184,
+      "weighted_f1": 0.7812926978593988,
+      "macro_precision": 0.7404813718450071,
+      "macro_recall": 0.5859954122334291
+    },
+    "sanity": {
+      "label_names": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+      ],
+      "true_distribution": {
+        "akiec": 86,
+        "bcc": 128,
+        "bkl": 267,
+        "df": 36,
+        "mel": 280,
+        "nv": 1678,
+        "vasc": 34
+      },
+      "pred_distribution": {
+        "akiec": 52,
+        "bcc": 126,
+        "bkl": 246,
+        "df": 10,
+        "mel": 469,
+        "nv": 1583,
+        "vasc": 23
+      },
+      "unique_predicted_classes": 7,
+      "collapsed_prediction": false
+    }
+  },
+  "last": {
+    "checkpoint_path": "E:\\Thesis\\skin_fl_q1_v2\\outputs\\checkpoints\\fedavg_secure_alpha05\\last_fedavg_secure_alpha05.pth",
+    "metrics": {
+      "accuracy": 0.7736149860502192,
+      "balanced_accuracy": 0.5859954122334291,
+      "macro_f1": 0.622445361199184,
+      "weighted_f1": 0.7812926978593988,
+      "macro_precision": 0.7404813718450071,
+      "macro_recall": 0.5859954122334291
+    },
+    "sanity": {
+      "label_names": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+      ],
+      "true_distribution": {
+        "akiec": 86,
+        "bcc": 128,
+        "bkl": 267,
+        "df": 36,
+        "mel": 280,
+        "nv": 1678,
+        "vasc": 34
+      },
+      "pred_distribution": {
+        "akiec": 52,
+        "bcc": 126,
+        "bkl": 246,
+        "df": 10,
+        "mel": 469,
+        "nv": 1583,
+        "vasc": 23
+      },
+      "unique_predicted_classes": 7,
+      "collapsed_prediction": false
+    }
+  }
+}

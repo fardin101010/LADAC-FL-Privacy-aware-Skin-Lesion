@@ -1,0 +1,12 @@
+FedProx Secure Alpha 1.0 Final Summary
+================================
+Selected checkpoint type: best
+Checkpoint used: outputs/checkpoints\fedprox_secure_alpha10\best_fedprox_secure_alpha10.pth
+Accuracy: 0.775608
+Balanced Accuracy: 0.674853
+Macro F1: 0.660704
+Weighted F1: 0.783918
+Macro Precision: 0.657858
+Macro Recall: 0.674853
+Unique predicted classes: 7
+Collapsed prediction: False

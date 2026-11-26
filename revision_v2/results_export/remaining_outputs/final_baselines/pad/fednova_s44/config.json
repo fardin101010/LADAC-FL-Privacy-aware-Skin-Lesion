@@ -1,0 +1,37 @@
+{
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "server_lr": 0.001,
+  "beta1": 0.9,
+  "beta2": 0.99,
+  "tau": 0.001,
+  "dataset": "pad",
+  "method": "fednova",
+  "seed": 44,
+  "weighted": true,
+  "aggregation": "uniform",
+  "client_sizes": [
+    236,
+    257,
+    427,
+    457,
+    98
+  ],
+  "split_sizes": [
+    1475,
+    362,
+    461
+  ],
+  "labels": [
+    "ACK",
+    "BCC",
+    "MEL",
+    "NEV",
+    "SCC",
+    "SEK"
+  ]
+}

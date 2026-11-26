@@ -1,0 +1,18 @@
+{
+    "best_round": 2,
+    "best_macro_f1": 0.9734069994074277,
+    "final_accuracy": 0.9607451763140386,
+    "final_macro_f1": 0.9521367378955998,
+    "final_weighted_f1": 0.9616109763733007,
+    "final_val_loss": 0.053856683891893666,
+    "unique_predicted_classes": 7,
+    "collapsed_prediction": false,
+    "dp_enabled": true,
+    "dp_clip_norm": 0.05,
+    "dp_noise_multiplier": 0.0001,
+    "dp_noise_std": 5e-06,
+    "encryption_enabled": true,
+    "encryption_type": "secure_aggregation_style_additive_mask_simulation",
+    "dp_applied_to": "model_delta_only",
+    "control_variate_delta": "encrypted_but_not_noised"
+}

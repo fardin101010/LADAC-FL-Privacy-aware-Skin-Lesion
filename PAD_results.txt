@@ -1,0 +1,690 @@
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\adaptive_a0.5_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 42,
+  "method": "adaptive",
+  "client_sizes": [
+    402,
+    353,
+    168,
+    281,
+    271
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\adaptive_a0.5_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5292841648590022,
+  "macro_f1": 0.48676046388143784,
+  "balanced_accuracy": 0.5414885443394811
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\adaptive_a0.5_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 43,
+  "method": "adaptive",
+  "client_sizes": [
+    397,
+    284,
+    91,
+    252,
+    451
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\adaptive_a0.5_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5336225596529284,
+  "macro_f1": 0.42526490417794766,
+  "balanced_accuracy": 0.46943071603286485
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\adaptive_a0.5_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 44,
+  "method": "adaptive",
+  "client_sizes": [
+    236,
+    257,
+    427,
+    457,
+    98
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\adaptive_a0.5_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.48156182212581344,
+  "macro_f1": 0.4299229390099016,
+  "balanced_accuracy": 0.5070258906843989
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\fedavg_a0.5_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 42,
+  "method": "fedavg",
+  "client_sizes": [
+    402,
+    353,
+    168,
+    281,
+    271
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\fedavg_a0.5_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.4924078091106291,
+  "macro_f1": 0.4591145835062729,
+  "balanced_accuracy": 0.5036129608295157
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\fedavg_a0.5_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 43,
+  "method": "fedavg",
+  "client_sizes": [
+    397,
+    284,
+    91,
+    252,
+    451
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\fedavg_a0.5_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5097613882863341,
+  "macro_f1": 0.4341530798894551,
+  "balanced_accuracy": 0.475927843882927
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\fedavg_a0.5_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 44,
+  "method": "fedavg",
+  "client_sizes": [
+    236,
+    257,
+    427,
+    457,
+    98
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\fedavg_a0.5_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.527114967462039,
+  "macro_f1": 0.46911137345775383,
+  "balanced_accuracy": 0.524014365535253
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\fedprox_a0.5_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 42,
+  "method": "fedprox",
+  "client_sizes": [
+    402,
+    353,
+    168,
+    281,
+    271
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\fedprox_a0.5_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.4924078091106291,
+  "macro_f1": 0.4591145835062729,
+  "balanced_accuracy": 0.5036129608295157
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\fedprox_a0.5_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 43,
+  "method": "fedprox",
+  "client_sizes": [
+    397,
+    284,
+    91,
+    252,
+    451
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\fedprox_a0.5_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5097613882863341,
+  "macro_f1": 0.4341530798894551,
+  "balanced_accuracy": 0.475927843882927
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\fedprox_a0.5_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 44,
+  "method": "fedprox",
+  "client_sizes": [
+    236,
+    257,
+    427,
+    457,
+    98
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\fedprox_a0.5_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5292841648590022,
+  "macro_f1": 0.47242982461965544,
+  "balanced_accuracy": 0.5249722199413832
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\original_a0.5_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 42,
+  "method": "original",
+  "client_sizes": [
+    402,
+    353,
+    168,
+    281,
+    271
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\original_a0.5_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5184381778741866,
+  "macro_f1": 0.47973565326833983,
+  "balanced_accuracy": 0.533917860580907
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\original_a0.5_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 43,
+  "method": "original",
+  "client_sizes": [
+    397,
+    284,
+    91,
+    252,
+    451
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\original_a0.5_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.4880694143167028,
+  "macro_f1": 0.40834265964769223,
+  "balanced_accuracy": 0.46534500865403466
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\original_a0.5_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 44,
+  "method": "original",
+  "client_sizes": [
+    236,
+    257,
+    427,
+    457,
+    98
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\original_a0.5_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5075921908893709,
+  "macro_f1": 0.41239909287213944,
+  "balanced_accuracy": 0.4826262424765198
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\scaffold_a0.5_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 42,
+  "method": "scaffold",
+  "client_sizes": [
+    402,
+    353,
+    168,
+    281,
+    271
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\scaffold_a0.5_k5_s42_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5314533622559653,
+  "macro_f1": 0.48848239119649833,
+  "balanced_accuracy": 0.5424463987456113
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\scaffold_a0.5_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 43,
+  "method": "scaffold",
+  "client_sizes": [
+    397,
+    284,
+    91,
+    252,
+    451
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\scaffold_a0.5_k5_s43_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.5357917570498916,
+  "macro_f1": 0.4273915667959831,
+  "balanced_accuracy": 0.47074305199087013
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\scaffold_a0.5_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\config.json
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 44,
+  "method": "scaffold",
+  "client_sizes": [
+    236,
+    257,
+    427,
+    457,
+    98
+  ]
+}
+
+FILE: E:\Thesis\skin_fl_q1_v2\revision_v2\supplementary_outputs\pad\scaffold_a0.5_k5_s44_r30_size112_lr0.003_mu0.01_weightedTrue_liveBNFalse_equalStepsFalse_sampleWeightedFalse\test.json
+{
+  "accuracy": 0.48156182212581344,
+  "macro_f1": 0.4299229390099016,
+  "balanced_accuracy": 0.5070258906843989
+}

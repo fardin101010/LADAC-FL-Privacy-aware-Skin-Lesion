@@ -1,0 +1,14 @@
+{
+  "run_name": "fedprox_secure_alpha05",
+  "method": "fedprox",
+  "alpha_tag": "0_5",
+  "fedprox_mu": 0.01,
+  "best_round": 10,
+  "best_global_macro_f1": 0.624954277658321,
+  "best_global_accuracy": 0.7843762455161419,
+  "best_checkpoint": "outputs/checkpoints\\fedprox_secure_alpha05\\best_fedprox_secure_alpha05.pth",
+  "last_checkpoint": "outputs/checkpoints\\fedprox_secure_alpha05\\last_fedprox_secure_alpha05.pth",
+  "warm_start_path": "outputs/checkpoints\\best_federated_fedavg_alpha_0_5.pth",
+  "history_path": "outputs/results\\fedprox_secure_alpha05\\history_fedprox_secure_alpha05.json",
+  "selection_rule": "best non-collapsed round by global_macro_f1, tie-break by global_accuracy"
+}

@@ -1,0 +1,31 @@
+{
+  "label_names": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "true_distribution": {
+    "akiec": 86,
+    "bcc": 128,
+    "bkl": 267,
+    "df": 36,
+    "mel": 280,
+    "nv": 1678,
+    "vasc": 34
+  },
+  "pred_distribution": {
+    "akiec": 52,
+    "bcc": 126,
+    "bkl": 246,
+    "df": 10,
+    "mel": 469,
+    "nv": 1583,
+    "vasc": 23
+  },
+  "unique_predicted_classes": 7,
+  "collapsed_prediction": false
+}

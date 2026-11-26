@@ -1,0 +1,74 @@
+[
+  {
+    "from_round": 1,
+    "to_round": 2,
+    "checkpoint_prev": "qs_secure_alpha05_round_01.pth",
+    "checkpoint_curr": "qs_secure_alpha05_round_02.pth",
+    "l2_distance": 605.0503221608992,
+    "model_updated": true
+  },
+  {
+    "from_round": 2,
+    "to_round": 3,
+    "checkpoint_prev": "qs_secure_alpha05_round_02.pth",
+    "checkpoint_curr": "qs_secure_alpha05_round_03.pth",
+    "l2_distance": 552.15841517436,
+    "model_updated": true
+  },
+  {
+    "from_round": 3,
+    "to_round": 4,
+    "checkpoint_prev": "qs_secure_alpha05_round_03.pth",
+    "checkpoint_curr": "qs_secure_alpha05_round_04.pth",
+    "l2_distance": 628.9666082279922,
+    "model_updated": true
+  },
+  {
+    "from_round": 4,
+    "to_round": 5,
+    "checkpoint_prev": "qs_secure_alpha05_round_04.pth",
+    "checkpoint_curr": "qs_secure_alpha05_round_05.pth",
+    "l2_distance": 593.0009446708,
+    "model_updated": true
+  },
+  {
+    "from_round": 5,
+    "to_round": 6,
+    "checkpoint_prev": "qs_secure_alpha05_round_05.pth",
+    "checkpoint_curr": "qs_secure_alpha05_round_06.pth",
+    "l2_distance": 611.0283975152715,
+    "model_updated": true
+  },
+  {
+    "from_round": 6,
+    "to_round": 7,
+    "checkpoint_prev": "qs_secure_alpha05_round_06.pth",
+    "checkpoint_curr": "qs_secure_alpha05_round_07.pth",
+    "l2_distance": 630.2844170958749,
+    "model_updated": true
+  },
+  {
+    "from_round": 7,
+    "to_round": 8,
+    "checkpoint_prev": "qs_secure_alpha05_round_07.pth",
+    "checkpoint_curr": "qs_secure_alpha05_round_08.pth",
+    "l2_distance": 530.0133170179841,
+    "model_updated": true
+  },
+  {
+    "from_round": 8,
+    "to_round": 9,
+    "checkpoint_prev": "qs_secure_alpha05_round_08.pth",
+    "checkpoint_curr": "qs_secure_alpha05_round_09.pth",
+    "l2_distance": 546.6460683548069,
+    "model_updated": true
+  },
+  {
+    "from_round": 9,
+    "to_round": 10,
+    "checkpoint_prev": "qs_secure_alpha05_round_09.pth",
+    "checkpoint_curr": "qs_secure_alpha05_round_10.pth",
+    "l2_distance": 560.9132842502646,
+    "model_updated": true
+  }
+]

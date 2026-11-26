@@ -1,0 +1,13 @@
+              precision    recall  f1-score   support
+
+       akiec       0.00      0.00      0.00        86
+         bcc       0.52      0.60      0.56       128
+         bkl       0.55      0.46      0.50       267
+          df       0.00      0.00      0.00        36
+         mel       0.47      0.50      0.48       280
+          nv       0.86      0.93      0.90      1678
+        vasc       0.76      0.38      0.51        34
+
+    accuracy                           0.76      2509
+   macro avg       0.45      0.41      0.42      2509
+weighted avg       0.72      0.76      0.74      2509

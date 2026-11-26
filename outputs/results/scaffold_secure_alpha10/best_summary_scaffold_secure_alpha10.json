@@ -1,0 +1,13 @@
+{
+  "run_name": "scaffold_secure_alpha10",
+  "method": "scaffold",
+  "alpha_tag": "1_0",
+  "best_round": 5,
+  "best_global_macro_f1": 0.04846171443167256,
+  "best_global_accuracy": 0.11040255081705859,
+  "best_checkpoint": "outputs/checkpoints\\scaffold_secure_alpha10\\best_scaffold_secure_alpha10.pth",
+  "last_checkpoint": "outputs/checkpoints\\scaffold_secure_alpha10\\last_scaffold_secure_alpha10.pth",
+  "warm_start_path": "outputs/checkpoints\\best_federated_fedavg_alpha_1_0.pth",
+  "history_path": "outputs/results\\scaffold_secure_alpha10\\history_scaffold_secure_alpha10.json",
+  "selection_rule": "best non-collapsed round by global_macro_f1, tie-break by global_accuracy"
+}

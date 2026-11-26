@@ -1,0 +1,56 @@
+
+Experiment: layerwise_scaffold_tuned_secure_alpha10_lr1e-4_ep1_dpclip0p05_noise0p0001_enc
+
+Alpha split:
+alpha_1_0
+
+Settings:
+NUM_ROUNDS = 10
+LOCAL_EPOCHS = 1
+LOCAL_LR = 0.0001
+SERVER_LR = 1.0
+BATCH_SIZE = 32
+WEIGHT_DECAY = 0.0001
+USE_CLASS_WEIGHTS = True
+USE_CENTRALIZED_INIT = True
+LOADED_CENTRALIZED_INIT = True
+FREEZE_BATCHNORM = True
+
+Method:
+LAYER-WISE ADAPTIVE SCAFFOLD (LA-SCAFFOLD)
+Layer groups: ['bn1', 'conv1', 'fc', 'layer1', 'layer2', 'layer3', 'layer4']
+Final layer betas: {'conv1': 0.6450403800764755, 'bn1': 0.5219450932449055, 'layer1': 1.5, 'layer2': 1.5, 'layer3': 0.8847985932198016, 'layer4': 0.8342951725733162, 'fc': 0.5361204776336355}
+
+Security:
+DP_ENABLED = True
+DP_CLIP_NORM = 0.05
+DP_NOISE_MULTIPLIER = 0.0001
+DP_NOISE_STD = 5e-06
+ENCRYPTION_ENABLED = True
+ENCRYPTION_TYPE = secure_aggregation_style_additive_mask_simulation
+DP_APPLIED_TO = model_delta_only
+CONTROL_VARIATE_DELTA = encrypted_but_not_noised
+
+Best round:
+2
+
+Best macro F1:
+0.972936
+
+Final accuracy:
+0.959415
+
+Final macro F1:
+0.950301
+
+Final weighted F1:
+0.960368
+
+Final validation loss:
+0.054276
+
+Unique predicted classes:
+7
+
+Collapsed prediction:
+False

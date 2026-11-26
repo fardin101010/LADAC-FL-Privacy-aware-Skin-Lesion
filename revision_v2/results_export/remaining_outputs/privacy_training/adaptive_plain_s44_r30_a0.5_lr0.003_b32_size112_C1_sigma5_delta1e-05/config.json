@@ -1,0 +1,22 @@
+{
+  "method": "adaptive",
+  "mode": "plain",
+  "seed": 44,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 14172693,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": null,
+  "sigma": null,
+  "delta": null,
+  "ideal_single_run_epsilon": null,
+  "quantized_sensitivity_bound": null,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 70.03982734680176
+}

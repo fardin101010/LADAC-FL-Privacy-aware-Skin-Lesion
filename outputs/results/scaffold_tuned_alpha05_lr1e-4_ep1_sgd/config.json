@@ -1,0 +1,26 @@
+{
+    "experiment_name": "scaffold_tuned_alpha05_lr1e-4_ep1_sgd",
+    "alpha_dir_name": "alpha_0_5",
+    "num_clients": 5,
+    "num_classes": 7,
+    "num_rounds": 10,
+    "local_epochs": 1,
+    "local_lr": 0.0001,
+    "server_lr": 1.0,
+    "batch_size": 32,
+    "weight_decay": 0.0001,
+    "use_class_weights": true,
+    "use_centralized_init": true,
+    "centralized_ckpt": "E:\\Thesis\\skin_fl_q1_v2\\outputs\\checkpoints\\best_resnet18_centralized_acc.pth",
+    "loaded_centralized_init": true,
+    "freeze_batchnorm": true,
+    "label_order": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+    ]
+}

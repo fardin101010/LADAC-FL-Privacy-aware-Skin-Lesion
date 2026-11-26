@@ -1,0 +1,22 @@
+{
+  "method": "scaffold",
+  "mode": "dp",
+  "seed": 43,
+  "rounds": 30,
+  "clients": 5,
+  "dimension": 9448462,
+  "alpha": 0.5,
+  "lr": 0.003,
+  "weighted": false,
+  "selection": "fixed final round",
+  "model_scale": 0.1,
+  "control_scale": 1.0,
+  "direction_scale": 1.0,
+  "clip": 1,
+  "sigma": 5,
+  "delta": 1e-05,
+  "ideal_single_run_epsilon": 5.856521769756932,
+  "quantized_sensitivity_bound": 2.0001832148470813,
+  "scope": "single-process trusted aggregation simulation; ideal Gaussian client-replacement budget conditional on fixed public partitions and public/disjoint evaluation; finite-precision sampling not certified; no joint release guarantee with nonprivate arms",
+  "elapsed_seconds": 110.21199703216553
+}

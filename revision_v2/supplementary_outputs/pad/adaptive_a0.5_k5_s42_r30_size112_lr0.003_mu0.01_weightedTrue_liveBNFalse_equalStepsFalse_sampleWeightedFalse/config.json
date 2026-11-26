@@ -1,0 +1,37 @@
+{
+  "root": "E:\\Thesis\\skin_fl_q1_v2",
+  "rounds": 30,
+  "size": 112,
+  "batch": 32,
+  "lr": 0.003,
+  "alpha": 0.5,
+  "clients": 5,
+  "mu": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "fedavg",
+    "fedprox",
+    "scaffold",
+    "original",
+    "adaptive"
+  ],
+  "weighted": true,
+  "final_test": true,
+  "live_bn": false,
+  "equal_steps": false,
+  "sample_weighted": false,
+  "pad": "data\\PAD-UFES-20",
+  "seed": 42,
+  "method": "adaptive",
+  "client_sizes": [
+    402,
+    353,
+    168,
+    281,
+    271
+  ]
+}
